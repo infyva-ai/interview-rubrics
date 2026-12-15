@@ -1,0 +1,144 @@
+ROLE|software-engineer|Software Engineer|Individual contributor, mid-level (adjust depth for junior or senior)
+C|Technical problem solving|Tell me about a hard bug or performance problem you diagnosed. How did you narrow it down, and what did you change?|You are handed a service that times out under load and you have no prior context. Walk me through your first two hours.|5: Forms and tests hypotheses systematically, uses data (logs, profiles, traces), finds the root cause, and adds a guard so it does not recur.|1: Guesses or changes things at random, cannot describe how the cause was confirmed, or credits someone else for the fix.
+C|Code quality and ownership|Describe a piece of code you wrote that you later regretted. What happened and what did you do about it?|A teammate's pull request works but is hard to read and has no tests. How do you review it?|5: Names specific tradeoffs, owns the mistake, and describes concrete practices (tests, reviews, refactors). Feedback is kind and specific.|1: Blames deadlines or others, treats tests and review as optional, or gives only vague style opinions.
+C|Collaboration and communication|Tell me about a time you disagreed with a teammate on a technical approach. How was it resolved?|A product manager asks for a feature you think will create heavy technical debt. What do you do?|5: Listens first, brings evidence, proposes options with costs, and commits to the decision once made.|1: Wins by escalating or going silent; cannot describe the other person's view fairly.
+C|Learning and adaptability|Describe a time you had to learn an unfamiliar language, system or codebase quickly. How did you get productive?|Your team is switching a core component to a technology you have never used. How do you approach the first month?|5: Has a deliberate learning loop (reading, small experiments, asking targeted questions) and a concrete result.|1: Waits to be taught, avoids unfamiliar work, or cannot give a concrete example.
+C|Delivery and prioritization|Tell me about a project that was at risk of slipping. What did you do?|You have three urgent requests from three stakeholders and time for one. How do you decide?|5: Surfaces risk early, cuts scope deliberately, communicates tradeoffs and still delivers the important part.|1: Hides problems until the deadline, or says yes to everything.
+X|Walk me through a system you designed or significantly changed. What would you do differently now?|B|Technical problem solving
+X|A production incident wakes you at 2 a.m. and the cause is in code you did not write. What are your first five actions?|S|Delivery and prioritization
+G|Explains tradeoffs and alternatives, not just the chosen solution
+G|Uses specific numbers or evidence when describing impact
+G|Talks about tests, monitoring and rollback without being prompted
+G|Credits teammates accurately and describes their own role precisely
+R|Cannot explain how their own code works at a basic level
+R|Every story ends with someone else being the problem
+R|Treats testing, review or on-call as someone else's job
+R|Answers stay abstract even after two follow-up probes
+ROLE|data-analyst|Data Analyst|Individual contributor
+C|Analytical rigor|Describe an analysis where the first answer turned out to be wrong. How did you find out and what did you do?|A dashboard shows conversion dropped 20 percent overnight. How do you determine whether it is real?|5: Checks data quality, definitions, segmentation and instrumentation changes before concluding; states confidence and caveats.|1: Reports the number as found, no validation step, cannot name possible data issues.
+C|SQL and tooling|Tell me about the most complex query or pipeline you have built. What made it hard and how did you validate it?|You need to join two tables where the key is not unique. How do you proceed?|5: Describes grain, joins, window functions or CTEs fluently and validates row counts and reconciliations.|1: Cannot describe a non-trivial query, or relies entirely on someone else to pull data.
+C|Business understanding|Give an example of an analysis that changed a decision. What was the decision before and after?|A stakeholder asks for a report but you suspect they are asking the wrong question. What do you do?|5: Clarifies the underlying decision first, ties analysis to an action, and quantifies the effect.|1: Delivers whatever is requested, no link to a decision or outcome.
+C|Communication of insight|Tell me about explaining a complex finding to a non-technical audience. How did you structure it?|Your result contradicts what the VP believes. How do you present it?|5: Leads with the answer, uses simple visuals, states uncertainty plainly, and invites challenge.|1: Buries the conclusion in method detail or softens the finding until it says nothing.
+C|Prioritization and ownership|Describe a time you had more requests than capacity. How did you triage?|Two teams each claim their request is the top priority. What do you do?|5: Uses impact and effort, negotiates openly, and sets expectations in writing.|1: First come first served, or silently drops work.
+X|Describe a metric you helped define. What were its weaknesses?|B|Business understanding
+X|How would you test whether a new onboarding flow improved retention? What could mislead you?|S|Analytical rigor
+G|Names the decision the analysis supported
+G|Volunteers limitations and data caveats
+G|Describes reconciling numbers against a second source
+G|Documents queries or definitions so others can reuse them
+R|Cannot explain how a metric is calculated
+R|Confuses correlation with causation when probed
+R|No example of pushing back on a request
+R|Presents charts but no recommendation
+ROLE|sales-development-rep|Sales Development Representative (SDR)|Outbound or inbound pipeline generation
+C|Resilience and coachability|Tell me about a stretch where you missed your numbers. What did you change?|After 40 cold calls with no meetings booked, what do you do with the next 40?|5: Reviews call data, changes approach, asks for coaching, and recovers with a measurable result.|1: Blames lead quality or territory; no change in behavior.
+C|Prospecting and research|Walk me through how you research a prospect before reaching out. Give a recent example.|You get a list of 200 accounts for the week. How do you decide who gets personalized outreach?|5: Has a repeatable method, personalizes using real signals, and prioritizes by fit and timing.|1: Mass-sends the same message or cannot describe any research.
+C|Communication and persuasion|Describe a time you turned a cold prospect into a conversation. What did you say first?|A prospect says 'we already use a competitor'. Role-play your response.|5: Short, curious and specific; asks a question rather than pitching; handles the objection without arguing.|1: Pushes the script, argues, or gives up at the first no.
+C|Activity discipline and metrics|What activity and conversion metrics did you track in your last role and how did you use them?|Your connect rate is fine but meetings booked are low. What do you investigate?|5: Knows their funnel numbers and diagnoses by stage (message, targeting, call handling, calendar follow-up).|1: Cannot quote their own numbers or only talks about effort, not conversion.
+C|Handoff and teamwork|Tell me about working with an account executive to hand off a lead. What made the handoff succeed or fail?|An AE tells you your last three meetings were poor quality. How do you respond?|5: Seeks specifics, adjusts qualification criteria, and agrees on a shared definition of a good meeting.|1: Defensive, or optimizes for meeting count regardless of quality.
+X|Tell me about the best outreach message you have written and why you think it worked.|B|Communication and persuasion
+X|You have 30 minutes before a big call block. How do you spend them?|S|Activity discipline and metrics
+G|Quotes real numbers (dials, connects, meetings, pipeline)
+G|Describes experiments on messaging and timing
+G|Treats rejection as data
+G|Can explain why a lead was or was not qualified
+R|Only talks about volume, never outcomes
+R|Blames leads, tools or manager for all misses
+R|Cannot give an example of personalization beyond mail-merge fields
+R|Overstates results without being able to explain them
+ROLE|account-executive|Account Executive (AE)|Mid-market or SMB B2B sales
+C|Discovery and qualification|Walk me through a deal where discovery changed your view of the opportunity.|A prospect wants a demo immediately but has not shared their problem. What do you do?|5: Uncovers pain, stakeholders, timeline and budget before presenting; willing to disqualify.|1: Leads with product features; every lead is treated as qualified.
+C|Negotiation and closing|Describe the hardest negotiation you have run. What did you give, what did you hold, and what was the outcome?|The buyer asks for a 30 percent discount at quarter end. How do you respond?|5: Trades concessions for commitments, protects value, and keeps the relationship intact.|1: Discounts first, or walks away without exploring options.
+C|Pipeline management|How do you build and inspect your forecast? Give a recent example where a deal slipped.|You are at 60 percent of quota with three weeks left. What is your plan?|5: Uses stage criteria, next steps and multi-threading; calls slipped deals early and honestly.|1: Hopeful forecasts, no mutual plan, surprised by slips.
+C|Stakeholder navigation|Tell me about winning a deal with multiple decision-makers or a blocker.|Your champion goes quiet two weeks before the expected close. What do you do?|5: Maps the buying group, finds alternate paths, and re-engages with value rather than pressure.|1: Single-threaded and waits.
+C|Integrity and coachability|Tell me about feedback from a manager that changed how you sell.|You realize your product does not fit a customer's need but they want to buy. What do you do?|5: Gives a specific change and result; puts customer fit before the sale.|1: Defensive about feedback; would close a poor fit.
+X|Walk me through your sales cycle from first touch to signed contract for your best deal last year.|B|Discovery and qualification
+X|How would you break into an account where a competitor is entrenched?|S|Stakeholder navigation
+G|Knows quota attainment, average deal size, and cycle length
+G|Describes a mutual close plan with dates
+G|Talks about customer outcomes and fit
+G|Specific about their own role versus team contributions
+R|Cannot give attainment numbers
+R|Always blames pricing or product for lost deals
+R|No examples of multi-threading
+R|Pressure tactics presented as best practice
+ROLE|customer-support-agent|Customer Support Agent|Chat, email or phone support
+C|Empathy and tone|Tell me about the most upset customer you have helped. What did you say and do?|A customer writes in all caps that your product ruined their day. How do you open your reply?|5: Acknowledges feelings genuinely, takes ownership, and moves to a clear next step.|1: Scripted apologies, defensiveness, or arguing about who is at fault.
+C|Problem solving|Describe a ticket where the cause was not obvious. How did you figure it out?|A customer reports an error you cannot reproduce. What do you do?|5: Asks targeted questions, checks logs or docs, escalates with a clear summary when needed.|1: Tells the customer to try again or closes the ticket.
+C|Accuracy and process|How do you make sure what you tell customers is correct and consistent?|You are unsure about a policy and the customer is waiting on chat. What do you do?|5: Verifies, uses the knowledge base, asks a colleague if needed, and never guesses.|1: Guesses to keep the handle time low.
+C|Efficiency under volume|Tell me about a high-volume day or week. How did you stay effective?|Your queue has 40 tickets and you are told to prioritize. What is your order?|5: Triages by urgency and impact, manages time, and still maintains quality.|1: Rushes and sacrifices accuracy, or cannot describe a method.
+C|Feedback and improvement|Tell me about a time you got quality feedback you disagreed with.|You notice the same issue appearing in many tickets. What do you do?|5: Considers the feedback honestly; reports patterns to product or support leads with examples.|1: Defensive, or treats each ticket in isolation.
+X|Rewrite this sentence in a friendlier tone: 'You did not follow the instructions.' (live exercise)|S|Empathy and tone
+X|Tell me about going beyond the script to help a customer.|B|Empathy and tone
+G|Uses specific customer stories with outcome
+G|Asks clarifying questions before answering
+G|Mentions documenting solutions for the team
+G|Stays calm in role-play of angry customer
+R|Blames customers for problems
+R|Cannot describe a method for triage
+R|Promises things outside policy
+R|Treats metrics as the only goal
+ROLE|registered-nurse|Registered Nurse (RN)|Hospital or clinic. Use alongside licensure and credential verification, which this guide does not replace.
+C|Patient safety and clinical judgment|Tell me about a time you noticed a patient's condition changing. What did you do and when?|A patient reports new chest discomfort while you are mid-medication pass. What are your priorities?|5: Recognizes early warning signs, escalates promptly following protocol, and documents clearly.|1: Waits to see if it resolves, or cannot name escalation steps.
+C|Communication and teamwork|Describe a handoff you gave or received that went badly or well. What made the difference?|A physician gives an order you believe may be unsafe. What do you do?|5: Uses structured handoff (e.g., SBAR), speaks up respectfully, and follows the chain of command.|1: Silent compliance or confrontation without structure.
+C|Compassion and patient-centered care|Tell me about caring for a distressed patient or family member.|A family member is angry about wait times and is blocking care. How do you respond?|5: Listens, acknowledges, explains in plain language, and protects the patient's care.|1: Dismissive or escalates conflict.
+C|Time management and prioritization|Describe your busiest shift. How did you prioritize?|You have five patients needing attention at the same time. How do you decide the order?|5: Uses acuity and safety, delegates appropriately, and communicates delays.|1: First come first served or cannot explain a method.
+C|Accountability and ethics|Tell me about a mistake or near miss you were involved in. What happened afterwards?|You see a colleague skip a required safety check. What do you do?|5: Reports promptly, focuses on learning and system fixes, and supports a just culture.|1: Hides errors or says they have never made one.
+X|How do you stay current with clinical practice and policy changes?|B|Accountability and ethics
+X|Describe how you educate a patient who is newly diagnosed with diabetes.|S|Compassion and patient-centered care
+G|Uses structured communication tools
+G|Escalates early and documents clearly
+G|Describes learning from near misses
+G|Mentions patient and family teaching
+R|Never admits a mistake or near miss
+R|Dismisses protocols as red tape
+R|Cannot explain prioritization by acuity
+R|Speaks about patients disrespectfully
+ROLE|warehouse-associate|Warehouse Associate|Picking, packing, receiving, forklift or similar floor work
+C|Safety mindset|Tell me about a time you saw an unsafe situation at work. What did you do?|A coworker is carrying a heavy box without the required equipment. What do you do?|5: Stops or speaks up, reports it, and follows safety rules even when it slows work.|1: Ignores it or says it is not their job.
+C|Reliability and attendance|Describe your attendance record. What do you do when something threatens your shift?|You are scheduled for a Saturday shift and a friend invites you on a trip. What do you do?|5: Communicates early, arranges coverage, and has a strong record.|1: Frequently late or absent with no accountability.
+C|Accuracy and attention to detail|Tell me about a time you caught an error in an order or count.|You find a pallet label that does not match the paperwork. What do you do?|5: Stops, verifies, reports to the right person, and records the fix.|1: Moves it along to avoid delay.
+C|Pace and physical stamina|Describe a high-volume period. How did you keep up pace and quality?|It is peak season and targets increase. How do you manage?|5: Sets a sustainable rhythm, asks for help when needed, and keeps accuracy.|1: Rushes with errors or burns out.
+C|Teamwork|Tell me about working with a team to finish a job on time.|A new teammate is struggling to learn the pick process. How do you help?|5: Offers help, shares tips, and keeps the line moving.|1: Works alone or criticizes others.
+X|Which equipment have you operated and what certifications do you hold? (verify against records)|B|Safety mindset
+X|What would you do if your scanner stopped working mid-shift?|S|Accuracy and attention to detail
+G|Mentions specific safety practices and equipment
+G|Concrete attendance examples
+G|Describes double-checking work
+G|Credits teammates
+R|Complains about safety rules
+R|History of no-call no-shows
+R|Blames others for errors
+R|Cannot describe previous warehouse or physical-work routines
+ROLE|recruiter|Recruiter (Talent Acquisition)|Full-cycle or technical recruiter
+C|Sourcing and pipeline|Tell me about a hard-to-fill role. How did you build the pipeline?|You have two weeks to find 10 qualified candidates for a niche role. What is your plan?|5: Uses multiple channels, refines searches, tracks funnel conversion, and engages passive candidates.|1: Relies on job boards only and waits.
+C|Assessment and judgment|Describe a time your read on a candidate differed from the hiring manager. What happened?|A candidate interviews well but their references are lukewarm. What do you do?|5: Uses structured criteria and evidence, discusses openly with the hiring manager, and documents reasoning.|1: Goes with gut feel or defers entirely.
+C|Stakeholder management|How do you align a hiring manager on role requirements and timelines?|A hiring manager keeps rejecting candidates without explanation. What do you do?|5: Holds intake sessions, calibrates with samples, sets SLAs, and gives data-backed feedback.|1: Passive order-taker or adversarial.
+C|Candidate experience and fairness|Tell me about a time you improved the candidate experience.|You notice interviewers asking inconsistent questions. How do you address it?|5: Pushes structured interviews, communication standards, and tracks candidate feedback.|1: Sees experience and fairness as outside their role.
+C|Ownership and metrics|What recruiting metrics do you track and which ones moved because of your actions?|Time to fill is rising. How do you diagnose it?|5: Breaks the funnel by stage and source, finds the bottleneck, and acts on it.|1: Cannot quote any metrics.
+X|How do you close a candidate who has a competing offer?|S|Stakeholder management
+X|Tell me about a time you declined to move a candidate forward even though the manager wanted to.|B|Assessment and judgment
+G|Quotes funnel metrics and source quality
+G|Uses structured scorecards
+G|Talks about candidate communication
+G|Handles compliance and fairness confidently
+R|Cannot explain how they evaluate candidates
+R|Ghosts candidates or treats them as a numbers game
+R|Takes credit for hires made by others
+R|Dismisses fairness or legal concerns
+ROLE|product-manager|Product Manager|Software product, mid-level
+C|Product sense and customer insight|Tell me about a product decision you made based on customer research. What did you learn?|You see users abandoning onboarding at step three. How do you investigate?|5: Combines qualitative and quantitative evidence, defines the problem before the solution.|1: Starts with a solution or relies on opinion.
+C|Prioritization and tradeoffs|Describe a time you said no to an important stakeholder. How did you decide?|You have capacity for one of three roadmap items. How do you choose?|5: Uses clear criteria (impact, effort, strategy, risk), explains tradeoffs, and gets alignment.|1: Everything is a priority or decisions are political.
+C|Execution and delivery|Walk me through a launch you led. What went wrong and how did you handle it?|Engineering says the deadline is not feasible. What do you do?|5: Negotiates scope, communicates early, and shares ownership of the outcome.|1: Pushes harder or blames engineering.
+C|Data and measurement|How did you define and measure success for a feature you shipped?|Your A/B test shows a lift in one metric and a drop in another. What do you do?|5: Defines success metrics up front, understands guardrails, and makes a reasoned call.|1: Cherry-picks metrics.
+C|Leadership without authority|Tell me about aligning a team that did not report to you.|Design and engineering disagree about the approach. How do you resolve it?|5: Builds shared context, listens, and facilitates a decision.|1: Escalates immediately or imposes a decision.
+X|Describe a product you think is poorly designed. What would you change and how would you validate it?|S|Product sense and customer insight
+X|Tell me about a launch that failed to meet its goal. What did you learn?|B|Data and measurement
+G|Starts from user problems with evidence
+G|Quantifies outcomes and uses guardrail metrics
+G|Credits engineers and designers
+G|Explains decisions not made, not just made
+R|Talks only about features, never outcomes
+R|Cannot name a decision they owned
+R|Treats stakeholders as obstacles
+R|No examples of using data

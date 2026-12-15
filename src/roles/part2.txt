@@ -1,0 +1,144 @@
+ROLE|engineering-manager|Engineering Manager|Manages a team of engineers
+C|People development|Tell me about an engineer you helped grow. What did you do and what changed?|An engineer with strong output keeps being dismissive in code reviews. How do you handle it?|5: Gives specific, timely feedback, sets expectations, follows up, and shows measurable growth in the person.|1: Avoids hard conversations or only manages output.
+C|Hiring and team building|Describe how you built or changed a team. How did you decide who to hire?|You must hire two engineers in six weeks. How do you structure the process?|5: Uses structured interviews with defined criteria and calibrates interviewers.|1: Relies on gut feel and similarity to the team.
+C|Delivery and planning|Tell me about a project that slipped. What did you do and what did you change afterwards?|Leadership wants a date for a project with large unknowns. What do you say?|5: Gives ranges, de-risks early, and negotiates scope openly.|1: Commits to a date without evidence or hides risk.
+C|Technical judgment|Describe a technical decision you had to make or arbitrate. How did you stay involved without micromanaging?|Two senior engineers disagree about architecture. How do you decide?|5: Frames criteria, hears both sides, makes or delegates a clear decision, and documents it.|1: Defers entirely or overrides without reasoning.
+C|Managing up and across|Tell me about a time you pushed back on a priority from above.|Another team's delay is blocking yours. What do you do?|5: Raises it with data, offers options, and maintains the relationship.|1: Complains without proposing anything.
+X|Tell me about a time you had to manage out a low performer or let someone go.|B|People development
+X|How do you keep your team healthy during a long crunch?|S|Delivery and planning
+G|Gives examples of concrete feedback conversations
+G|Takes responsibility for team outcomes
+G|Describes how they measure team health and delivery
+G|Names tradeoffs when saying no
+R|Takes credit for team work
+R|Cannot describe any difficult conversation
+R|Treats attrition as always someone else's fault
+R|Still wants to code all day and avoids management tasks
+ROLE|ux-designer|UX / Product Designer|Mid-level product designer
+C|Design process and research|Walk me through a project from problem to launch. Where did research change your direction?|You have one week and no research budget. How do you learn about users?|5: Defines the problem, uses lightweight research methods, and iterates based on evidence.|1: Jumps to visuals without understanding the problem.
+C|Craft and systems thinking|Show me a design you are proud of and explain the decisions behind it.|The team is adding a new component. How do you decide whether it belongs in the design system?|5: Explains rationale for hierarchy, accessibility and consistency; considers edge cases.|1: Describes only aesthetics.
+C|Collaboration with engineering and product|Tell me about a time engineering said your design was not feasible.|A PM wants to ship a feature with a known usability problem. What do you do?|5: Finds a smaller version that preserves the core experience and shares the tradeoff.|1: Rigid or gives in without raising concerns.
+C|Feedback and critique|Describe feedback that significantly changed your design.|A stakeholder dislikes your design but cannot say why. How do you proceed?|5: Seeks the underlying goal, reframes feedback around user needs.|1: Defensive or redesigns without understanding.
+C|Accessibility and inclusion|How do you consider accessibility in your work? Give an example.|How would you test a flow for users with low vision?|5: Knows contrast, focus order, labels and assistive tech; tests with real users.|1: Treats accessibility as an afterthought.
+X|How did you measure whether a design worked after launch?|B|Design process and research
+X|Redesign the sign-up form for a service with a high drop-off. What do you do first?|S|Design process and research
+G|Shows process and reasons, not just final screens
+G|Mentions usability tests and results
+G|Accessible by default
+G|Describes working constraints honestly
+R|Portfolio cannot be explained in their own words
+R|Takes credit for team design work without nuance
+R|Resistant to critique
+R|No measures of success
+ROLE|marketing-manager|Marketing Manager|Demand generation or growth, B2B or B2C
+C|Strategy and prioritization|Tell me about a campaign you planned from scratch. How did you decide on channels and budget?|You have half the budget you asked for. What do you cut?|5: Starts from goals and audience, sets targets, makes reasoned tradeoffs.|1: Lists tactics with no link to goals.
+C|Analytical thinking|Describe a campaign that underperformed. How did you diagnose it?|Leads are up but pipeline is flat. What do you investigate?|5: Breaks down funnel stages, checks lead quality and attribution, then tests changes.|1: Defends vanity metrics.
+C|Creativity and messaging|Tell me about a message or creative idea that significantly outperformed. Why?|Write a positioning statement for a product you know. Talk me through it.|5: Clear audience, problem, differentiation; supported by customer language.|1: Generic claims and buzzwords.
+C|Cross-functional collaboration|Tell me about working with sales to improve lead quality.|Sales says marketing leads are poor. How do you respond?|5: Agrees on definitions, analyzes outcomes, and updates scoring together.|1: Defensive or blames sales.
+C|Ownership and results|What results did you own last year, in numbers?|A major channel stops working suddenly. What do you do?|5: Has concrete numbers, owns misses, and builds contingency.|1: Cannot quantify results.
+X|How do you decide when to stop a channel or campaign?|S|Strategy and prioritization
+X|Describe an experiment you ran. What was the hypothesis and result?|B|Analytical thinking
+G|Uses numbers for goals and results
+G|Learns from failed campaigns
+G|Knows the customer's actual words
+G|Works well with sales and product
+R|Only vanity metrics
+R|Takes credit for results driven by others or by seasonality
+R|No testing discipline
+R|Can't explain budget decisions
+ROLE|accountant|Accountant|Staff or senior accountant (GAAP)
+C|Technical accuracy|Tell me about a complex accounting issue you resolved. How did you research it?|A revenue transaction does not fit your usual treatment. How do you determine the correct approach?|5: Cites standards, documents reasoning, consults appropriately.|1: Guesses or relies on precedent only.
+C|Attention to detail and controls|Describe a time you found an error before it reached the financial statements.|You notice a recurring reconciliation variance of a small amount. What do you do?|5: Investigates cause, fixes the process, and documents.|1: Writes it off as immaterial without checking.
+C|Deadlines and close process|Walk me through your role in month-end close. What did you improve?|Two deadlines collide at close. What do you do?|5: Plans backwards, communicates early, and protects the critical items.|1: Misses deadlines or hides issues.
+C|Integrity and ethics|Tell me about a time you were pressured to change a number or treatment.|A manager asks you to book an expense in the next period to hit a target. What do you do?|5: Refuses clearly, escalates appropriately, and documents.|1: Goes along or avoids the issue.
+C|Communication|Tell me about explaining a financial issue to a non-accountant.|A department head disputes a charge. How do you handle it?|5: Uses plain language, shows support, stays factual.|1: Jargon or defensiveness.
+X|Which systems have you used (ERP, spreadsheets) and what did you automate?|B|Deadlines and close process
+X|Walk through how you would reconcile a bank account that is out by a few thousand dollars.|S|Attention to detail and controls
+G|Names specific standards or controls
+G|Process improvement examples
+G|Clear ethical stance
+G|Accurate with detail in answers
+R|Vague on standards and process
+R|Willing to bend numbers
+R|Takes shortcuts under pressure
+R|Cannot describe a reconciliation
+ROLE|hr-generalist|HR Generalist|Employee relations, onboarding, compliance (US context; confirm local law)
+C|Employee relations|Tell me about a complaint you investigated. How did you handle it?|An employee reports their manager for unfair treatment. What are your first steps?|5: Takes it seriously, documents, stays impartial, follows policy and law.|1: Dismisses it or takes sides early.
+C|Compliance knowledge|Which employment laws do you apply most often and how do you stay current?|A manager wants to dismiss someone right after a leave request. What do you advise?|5: Identifies risks, advises process, and involves legal when needed.|1: Cannot cite relevant laws or protocols.
+C|Confidentiality and judgment|Describe a time you held sensitive information under pressure.|A leader asks for information about an employee they should not have. What do you do?|5: Holds the line, explains why, and offers an appropriate alternative.|1: Shares to avoid conflict.
+C|Partnering with managers|Tell me about coaching a manager through a difficult situation.|A manager wants you to just handle a performance issue for them. What do you say?|5: Coaches them to own it with support, documents.|1: Takes it over or refuses.
+C|Process and program delivery|Describe a program or process you improved (onboarding, reviews, benefits).|You have a week to prepare for open enrollment. How do you plan?|5: Plans timeline, communications, and risk checks, and measures outcomes.|1: Reactive and unstructured.
+X|How do you balance employee advocacy with company risk?|S|Employee relations
+X|Tell me about a time you had to deliver bad news to an employee.|B|Confidentiality and judgment
+G|Documents consistently
+G|Uses neutral, non-judgmental language
+G|Can cite specific laws or policies
+G|Coaches managers rather than replacing them
+R|Gossips or hints at confidential cases
+R|Sides immediately with one party
+R|Little knowledge of compliance
+R|Treats HR as purely administrative
+ROLE|project-manager|Project Manager|Cross-functional projects
+C|Planning and scope|Tell me about a project you planned from kickoff. How did you define scope and milestones?|A stakeholder asks for a major scope addition midway through. What do you do?|5: Uses change control, shows impact on time and cost, and gets explicit decisions.|1: Absorbs scope without comment.
+C|Risk management|Describe a risk that materialized. How did you handle it?|You discover a dependency will be late. What do you do?|5: Identifies early, escalates with options, updates plan.|1: Waits and hopes.
+C|Stakeholder communication|How do you keep stakeholders informed? Give an example of a difficult update.|The sponsor wants a green status but you see problems. How do you report it?|5: Honest and timely status with clear asks.|1: Hides or softens issues.
+C|Leading without authority|Tell me about getting a team to deliver when you did not manage them.|A team member keeps missing commitments. What do you do?|5: Clarifies expectations, finds blockers, escalates fairly.|1: Complains or ignores it.
+C|Delivery and learning|Tell me about a project that failed or was cancelled. What did you learn?|Midway you realize the project will not meet its goal. What do you do?|5: Raises it, reassesses, and recommends stop or pivot.|1: Pushes ahead without reassessing.
+X|Which tools and methods do you use (Agile, waterfall, hybrid) and why?|B|Planning and scope
+X|How do you run a post-project review?|B|Delivery and learning
+G|Concrete examples with dates and outcomes
+G|Escalates early with options
+G|Uses data to track progress
+G|Admits misses
+R|Only talks about tools, not outcomes
+R|Always green status
+R|Blames team for slips
+R|No lessons learned
+ROLE|customer-success-manager|Customer Success Manager|B2B SaaS accounts
+C|Onboarding and adoption|Tell me about onboarding a customer who was slow to adopt. What did you do?|A new customer has not logged in for three weeks. What do you do?|5: Reaches out with a plan, identifies blockers, ties to the customer's goals.|1: Sends generic emails or waits.
+C|Retention and renewal|Describe a renewal at risk. How did you handle it?|A customer says they will not renew because of price. How do you respond?|5: Explores value delivered, involves stakeholders, offers options without just discounting.|1: Discounts immediately or avoids the conversation.
+C|Relationship building|How do you build trust with executive stakeholders?|Your champion leaves the customer company. What do you do?|5: Multi-threads, restarts relationship, and re-establishes value.|1: Single-threaded.
+C|Commercial awareness|Tell me about an expansion you drove.|How would you identify expansion opportunities in your book?|5: Uses usage data and goals to identify genuine fit.|1: Pushes upsells without fit.
+C|Cross-functional advocacy|Tell me about advocating for a customer inside your company.|A customer demands a feature not on the roadmap. What do you do?|5: Gathers context, shares evidence with product, and is honest with the customer.|1: Promises or ignores.
+X|What health metrics do you track and which predicts churn best for you?|B|Retention and renewal
+X|Tell me about a customer you lost and what you would do differently.|B|Retention and renewal
+G|Quotes retention and expansion numbers
+G|Customer outcomes, not product features
+G|Honest with customers
+G|Uses data for risk
+R|Over-promises on roadmap
+R|Cannot cite metrics
+R|Reactive only
+R|Treats renewals as the only goal
+ROLE|sales-manager|Sales Manager|Manages a team of sellers
+C|Coaching and development|Tell me about a rep you coached from underperformance. What did you do?|A top performer ignores process. How do you manage them?|5: Uses call reviews, specific skill goals, and tracks improvement.|1: Only inspects numbers.
+C|Forecasting and pipeline|How do you run pipeline reviews and what makes your forecast accurate?|Your team is behind at mid-quarter. What do you do?|5: Inspects stage criteria, finds risk early, and adjusts plan.|1: Optimistic roll-ups.
+C|Hiring|Describe how you hire sellers. What predicted success?|You need to hire quickly. How do you avoid mistakes?|5: Uses structured interview and exercise; checks references.|1: Hires on charisma.
+C|Culture and accountability|Tell me about handling a performance problem fairly.|A rep is behind on quota but working hard. What do you do?|5: Diagnoses cause, provides support, sets clear plan.|1: Avoids conversation or punishes unfairly.
+C|Strategy and cross-team work|Tell me about a change you made to the sales process.|Marketing and sales disagree on lead handoff. How do you work it out?|5: Defines shared criteria and data.|1: Blames marketing.
+X|How do you balance personal selling with managing?|S|Coaching and development
+X|Tell me about letting someone go.|B|Culture and accountability
+G|Gives numbers on team results and distribution
+G|Specific coaching examples
+G|Tracks leading indicators
+G|Holds standards fairly
+R|Takes credit for reps' wins
+R|Not able to describe coaching approach
+R|Hero selling replaces management
+R|Blames reps or market
+ROLE|financial-analyst|Financial Analyst|FP&A or corporate finance
+C|Modeling and accuracy|Walk me through a financial model you built. How did you check it?|A forecast model gives an output that seems too high. What do you check?|5: Checks assumptions, formulas, and reconciliation, performs sensitivity.|1: Trusts the model.
+C|Business partnering|Tell me about a recommendation you made that changed a decision.|A budget owner pushes back on your numbers. How do you respond?|5: Explains drivers, listens to context, adjusts when justified.|1: Defensive or yields without reasoning.
+C|Communication|Describe presenting financial results to a non-finance audience.|You have five minutes to explain a variance to executives. How do you structure it?|5: Lead with the answer and drivers, then actions.|1: Reads the numbers.
+C|Attention to detail|Tell me about catching a material error.|You find an error after the numbers were sent. What do you do?|5: Reports immediately, corrects and prevents recurrence.|1: Hides or delays.
+C|Prioritization|Describe handling competing deadlines during budget season.|Two executives ask for urgent analyses. What do you do?|5: Clarifies needs and deadlines and negotiates.|1: Doesn't communicate.
+X|How do you decide which assumptions drive a forecast most?|S|Modeling and accuracy
+X|What are the main drivers of margin in a business you know well?|B|Business partnering
+G|Describes drivers and sensitivities
+G|Names the decision supported
+G|Owns errors quickly
+G|Clear explanations
+R|Cannot walk through own model
+R|Hides errors
+R|No business context
+R|Poor Excel or tool fundamentals

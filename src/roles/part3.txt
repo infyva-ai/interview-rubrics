@@ -1,0 +1,144 @@
+ROLE|administrative-assistant|Administrative Assistant|Office or executive support
+C|Organization and prioritization|Describe how you manage a day with many competing requests.|Three people each say their request is urgent. How do you decide?|5: Clarifies deadlines and impact, communicates clearly, and keeps a system.|1: Reactive and forgets items.
+C|Discretion and judgment|Tell me about handling confidential information.|You overhear sensitive news about a layoff. A colleague asks what you know. What do you do?|5: Declines politely without lying and keeps confidence.|1: Shares or hints.
+C|Communication|Tell me about writing or speaking on behalf of an executive.|An executive asks you to decline a meeting with a key client. How do you word it?|5: Clear, courteous, preserves the relationship.|1: Abrupt or unclear.
+C|Initiative and problem solving|Describe a time you fixed a problem before anyone asked.|The travel booking falls through the night before a trip. What do you do?|5: Acts quickly, offers options, and informs the right people.|1: Waits for instructions.
+C|Technology and accuracy|Which tools do you use daily and how do you avoid errors?|You find a double-booked calendar for a leader. What do you do?|5: Resolves, informs, and sets a prevention habit.|1: Ignores or panics.
+X|Tell me about a time you had to say no to a senior person.|B|Discretion and judgment
+X|How would you organize an offsite for 40 people on a small budget?|S|Organization and prioritization
+G|Specific systems and routines
+G|Calm under pressure
+G|Discreet in stories
+G|Proactive
+R|Gossips about past employers
+R|Disorganized answers
+R|Needs constant direction
+R|Blames others for missed details
+ROLE|retail-associate|Retail Sales Associate|Store floor and checkout
+C|Customer service|Tell me about helping a customer who was frustrated or unsure.|A customer is upset about a return outside the policy window. What do you do?|5: Listens, explains policy kindly, offers alternatives, involves a manager if needed.|1: Argues or ignores.
+C|Reliability and punctuality|Describe your attendance and how you handle schedule changes.|You are asked to stay late on short notice. How do you respond?|5: Honest about limits, flexible when possible, communicates.|1: Frequently late, excuses.
+C|Honesty and cash handling|Tell me about handling money or inventory accurately.|Your register is off by 20 dollars at close. What do you do?|5: Recount, report honestly, follow procedure.|1: Hides or pockets.
+C|Teamwork|Tell me about a time you helped a coworker during a rush.|The store is short-staffed and the line is long. What do you do?|5: Prioritizes, communicates, supports teammates.|1: Stays in own lane.
+C|Sales mindset|Describe a time you helped a customer find the right product.|A customer says they are just browsing. How do you approach them?|5: Friendly, low pressure, asks open questions.|1: Pushy or ignores.
+X|How do you stay positive during a slow or very busy shift?|B|Reliability and punctuality
+X|You see someone concealing merchandise. What do you do?|S|Honesty and cash handling
+G|Gives customer stories with detail
+G|Honest about mistakes
+G|Follows policy and safety
+G|Positive energy
+R|Dismissive about customers
+R|Dishonest about past reasons for leaving
+R|Cannot handle conflict
+R|Ignores store policy
+ROLE|restaurant-server|Restaurant Server|Front-of-house table service
+C|Hospitality and communication|Tell me about a guest experience you turned around.|A guest says the dish is not what they expected. What do you do?|5: Listens, apologizes, solves quickly, informs the kitchen or manager.|1: Defensive or blames kitchen.
+C|Multitasking under pressure|Describe your busiest shift. How did you manage tables?|You have five tables sitting down at once. How do you sequence?|5: Greets quickly, sets expectations, prioritizes by need.|1: Overwhelmed or ignores tables.
+C|Menu and allergy knowledge|How do you learn a menu? How do you handle allergy questions?|A guest says they have a severe nut allergy. What do you do?|5: Takes it seriously, confirms with the kitchen, never guesses.|1: Guesses or dismisses.
+C|Teamwork|Tell me about working with kitchen and bar staff under pressure.|A cook is behind and your table is waiting. What do you do?|5: Communicates calmly, updates the guest.|1: Complains or blames.
+C|Reliability and honesty|How do you handle cash and tips? What is your attendance record?|You realize you undercharged a table. What do you do?|5: Tells the manager and fixes it.|1: Keeps quiet.
+X|How do you recommend dishes without being pushy?|S|Hospitality and communication
+X|Tell me about a difficult guest and how you responded.|B|Hospitality and communication
+G|Calm and specific in stories
+G|Treats allergies as safety
+G|Positive about teammates
+G|Understands sales and tips ethically
+R|Blames guests
+R|Complains about colleagues
+R|Casual about food safety
+R|Unreliable history
+ROLE|truck-driver|Commercial Truck Driver|CDL driver. Verify license, endorsements, medical card and driving record separately.
+C|Safety and compliance|Tell me about your safety record. Describe a situation where you chose safety over schedule.|You are near your hours-of-service limit and the delivery is late. What do you do?|5: Follows the rules, communicates with dispatch, and documents.|1: Bends rules.
+C|Reliability and time management|Describe how you plan a long route and handle delays.|Heavy weather closes your route. What is your plan?|5: Plans alternatives, communicates early, keeps safe.|1: Takes risks or goes silent.
+C|Vehicle care and inspection|Walk me through your pre-trip inspection.|You notice a brake issue during the trip. What do you do?|5: Stops safely, reports, follows procedure.|1: Continues driving.
+C|Communication and customer handling|Tell me about a delivery dispute and how you solved it.|The receiver refuses a load. What do you do?|5: Stays calm, contacts dispatch, documents.|1: Argues.
+C|Integrity and record keeping|How do you keep logs and paperwork accurate?|You realize you made an error in your log. What do you do?|5: Corrects and reports honestly.|1: Hides it.
+X|How do you manage fatigue on long hauls?|B|Safety and compliance
+X|Tell me about a close call and what you learned.|B|Safety and compliance
+G|Detailed inspection routine
+G|Open about incidents
+G|Communicates with dispatch
+G|Respects rules
+R|Casual about hours rules
+R|Hides incidents
+R|Blames others for accidents
+R|Cannot describe an inspection
+ROLE|teacher|K-12 Teacher|Classroom teacher. Verify certification and background checks separately.
+C|Classroom management|Describe how you set expectations and handle disruptions.|A student repeatedly disrupts class. What do you do?|5: Proactive routines, calm responses, restores relationships.|1: Punitive or inconsistent.
+C|Instruction and differentiation|Tell me about a lesson you designed for students at different levels.|Half your class did not master today's concept. What do you do tomorrow?|5: Uses formative assessment, reteaches, and differentiates.|1: Moves on regardless.
+C|Family and colleague communication|Tell me about working with a difficult parent or guardian.|A parent disputes a grade. How do you respond?|5: Listens, explains criteria, finds a path.|1: Defensive.
+C|Student care and inclusion|Describe supporting a student with unique needs.|You suspect a student is struggling at home. What do you do?|5: Follows protocol, involves counselors, protects trust.|1: Ignores or acts alone.
+C|Reflection and growth|What feedback changed your teaching?|A lesson flops. What do you do next?|5: Analyzes evidence, adjusts, seeks input.|1: Blames students.
+X|How do you measure student progress beyond tests?|B|Instruction and differentiation
+X|How do you integrate technology without losing focus?|S|Instruction and differentiation
+G|Student-centered examples
+G|Data used to adapt lessons
+G|Positive relationships
+G|Clear on mandatory reporting
+R|Blames students
+R|Punitive discipline focus
+R|No assessment methods
+R|Dismisses families
+ROLE|field-service-technician|Field Service Technician|On-site repair, install or maintenance
+C|Technical troubleshooting|Tell me about a hard fault you diagnosed on site.|A unit fails intermittently and you cannot reproduce it. What do you do?|5: Systematic checks, isolates variables, documents.|1: Replaces parts at random.
+C|Safety and procedure|Describe a time you followed a safety procedure that cost time.|A customer asks you to skip a lockout step. What do you do?|5: Refuses politely and explains.|1: Complies.
+C|Customer communication|Tell me about explaining a technical issue to a non-technical customer.|You find the repair will cost more than quoted. What do you do?|5: Explains, gives options, gets approval first.|1: Proceeds without consent.
+C|Time and route management|How do you plan a day with several calls?|A job runs long and you will miss the next appointment. What do you do?|5: Calls ahead, reprioritizes, and keeps standards.|1: Rushes or ghosts.
+C|Documentation|How do you record work and parts used?|You used a part not logged. What do you do?|5: Corrects records.|1: Ignores.
+X|Which tools, systems or certifications are you most confident with?|B|Technical troubleshooting
+X|Tell me about a time you had to learn a new product quickly.|B|Technical troubleshooting
+G|Systematic troubleshooting
+G|Safety-first
+G|Transparent with customers
+G|Good documentation
+R|Cuts corners
+R|Overpromises
+R|Vague on technical detail
+R|Poor records
+ROLE|devops-engineer|DevOps / Site Reliability Engineer|Infrastructure, CI/CD and operations
+C|Reliability and incident response|Tell me about the worst incident you handled. What was your role and what changed after?|An alert fires at 3 a.m. for elevated error rates. What are your first steps?|5: Triage, mitigate, communicate, then blameless post-incident learning.|1: Hero fixes without follow-up.
+C|Automation and infrastructure|Describe automation you built that saved time or reduced risk.|A manual deployment step keeps causing errors. What do you do?|5: Automates, tests, documents, measures effect.|1: Keeps workaround.
+C|Security and risk awareness|Describe a security issue you found or handled.|A secret was committed to a repository. What do you do?|5: Rotate immediately, investigate, and prevent recurrence.|1: Deletes the commit only.
+C|Collaboration with developers|Tell me about working with a team that resisted a change.|Developers want to deploy on Fridays. How do you respond?|5: Explains risk, offers guardrails, collaborates.|1: Blocks without a plan.
+C|Observability and capacity|How do you decide what to monitor and alert on?|Alerts are noisy and the team ignores them. What do you do?|5: Reduces noise, defines SLOs.|1: Adds more alerts.
+X|Walk me through your CI/CD pipeline design.|B|Automation and infrastructure
+X|How would you migrate a service with minimal downtime?|S|Reliability and incident response
+G|Blameless post-incident culture
+G|Quantified improvements (MTTR, deploy frequency)
+G|Talks about SLOs
+G|Documents runbooks
+R|Blames individuals
+R|No monitoring stories
+R|Ignores security
+R|Manual-only mindset
+ROLE|data-scientist|Data Scientist|Applied ML or statistics
+C|Statistical and ML fundamentals|Tell me about a model you built. How did you choose and validate it?|Your model has great accuracy on the test set but poor results in production. What do you check?|5: Looks at leakage, drift, distribution shift, metrics suited to the problem.|1: Reports accuracy only.
+C|Problem framing|Describe a time you reframed a vague business request.|Stakeholders ask for AI to reduce churn. How do you begin?|5: Clarifies the decision, defines the target, and checks data feasibility.|1: Starts modeling.
+C|Experimentation|Tell me about an experiment you designed. What could have gone wrong?|How do you decide sample size and duration for a test?|5: Considers power, effect size, novelty effects, guardrails.|1: Stops when significant.
+C|Communication|Tell me about explaining model limits to non-technical leaders.|A model flags certain groups more often. What do you do?|5: Investigates fairness, impacts, and reports honestly.|1: Dismisses.
+C|Engineering and reproducibility|How do you make your work reproducible and maintainable?|You must hand off a notebook to engineering. How do you prepare it?|5: Clean code, tests, documentation, and monitoring.|1: Throws over the wall.
+X|Describe a modeling approach you rejected and why.|B|Statistical and ML fundamentals
+X|How do you handle missing or biased training data?|S|Statistical and ML fundamentals
+G|Explains limits and assumptions
+G|Ties modeling to decisions
+G|Cares about monitoring
+G|Honest about failures
+R|Only uses buzzwords
+R|No validation approach
+R|Ignores data quality
+R|Cannot explain the model simply
+ROLE|operations-manager|Operations Manager|Runs processes, teams or sites
+C|Process improvement|Tell me about a process you improved. What was the result?|Throughput drops 15 percent for no obvious reason. How do you find out why?|5: Maps the process, finds the bottleneck with data, and tests a fix.|1: Adds pressure.
+C|People leadership|Describe managing a team through a difficult period.|A strong employee keeps missing shifts. What do you do?|5: Has a direct, supportive, fair conversation with documentation.|1: Ignores or punishes harshly.
+C|Planning and resource allocation|How do you plan staffing and capacity?|Demand spikes by 30 percent next month. What is your plan?|5: Forecasts, prioritizes, uses flexible options.|1: Reacts at the last minute.
+C|Quality and safety|Tell me about a quality or safety issue you handled.|You find a recurring defect traced to a shortcut. What do you do?|5: Fixes root cause and fair accountability.|1: Blames operators.
+C|Budget and metrics|Which KPIs do you track and how do you use them?|You must cut costs 10 percent. Where do you start?|5: Analyzes drivers, protects quality and people.|1: Cuts evenly.
+X|Tell me about a decision that went badly. What did you change?|B|Process improvement
+X|How do you communicate change to a skeptical team?|S|People leadership
+G|Quantified results and KPIs
+G|Root cause analysis
+G|Fair, direct with people
+G|Plans for contingencies
+R|Takes credit for team results
+R|Short-term fixes only
+R|No metrics
+R|Blames frontline staff
