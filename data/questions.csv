@@ -1,0 +1,325 @@
+id,role_slug,role,competency,type,question
+software-engineer-01,software-engineer,Software Engineer,Technical problem solving,behavioral,"Tell me about a hard bug or performance problem you diagnosed. How did you narrow it down, and what did you change?"
+software-engineer-02,software-engineer,Software Engineer,Technical problem solving,situational,You are handed a service that times out under load and you have no prior context. Walk me through your first two hours.
+software-engineer-03,software-engineer,Software Engineer,Code quality and ownership,behavioral,Describe a piece of code you wrote that you later regretted. What happened and what did you do about it?
+software-engineer-04,software-engineer,Software Engineer,Code quality and ownership,situational,A teammate's pull request works but is hard to read and has no tests. How do you review it?
+software-engineer-05,software-engineer,Software Engineer,Collaboration and communication,behavioral,Tell me about a time you disagreed with a teammate on a technical approach. How was it resolved?
+software-engineer-06,software-engineer,Software Engineer,Collaboration and communication,situational,A product manager asks for a feature you think will create heavy technical debt. What do you do?
+software-engineer-07,software-engineer,Software Engineer,Learning and adaptability,behavioral,"Describe a time you had to learn an unfamiliar language, system or codebase quickly. How did you get productive?"
+software-engineer-08,software-engineer,Software Engineer,Learning and adaptability,situational,Your team is switching a core component to a technology you have never used. How do you approach the first month?
+software-engineer-09,software-engineer,Software Engineer,Delivery and prioritization,behavioral,Tell me about a project that was at risk of slipping. What did you do?
+software-engineer-10,software-engineer,Software Engineer,Delivery and prioritization,situational,You have three urgent requests from three stakeholders and time for one. How do you decide?
+software-engineer-11,software-engineer,Software Engineer,Technical problem solving,behavioral,Walk me through a system you designed or significantly changed. What would you do differently now?
+software-engineer-12,software-engineer,Software Engineer,Delivery and prioritization,situational,A production incident wakes you at 2 a.m. and the cause is in code you did not write. What are your first five actions?
+data-analyst-01,data-analyst,Data Analyst,Analytical rigor,behavioral,Describe an analysis where the first answer turned out to be wrong. How did you find out and what did you do?
+data-analyst-02,data-analyst,Data Analyst,Analytical rigor,situational,A dashboard shows conversion dropped 20 percent overnight. How do you determine whether it is real?
+data-analyst-03,data-analyst,Data Analyst,SQL and tooling,behavioral,Tell me about the most complex query or pipeline you have built. What made it hard and how did you validate it?
+data-analyst-04,data-analyst,Data Analyst,SQL and tooling,situational,You need to join two tables where the key is not unique. How do you proceed?
+data-analyst-05,data-analyst,Data Analyst,Business understanding,behavioral,Give an example of an analysis that changed a decision. What was the decision before and after?
+data-analyst-06,data-analyst,Data Analyst,Business understanding,situational,A stakeholder asks for a report but you suspect they are asking the wrong question. What do you do?
+data-analyst-07,data-analyst,Data Analyst,Communication of insight,behavioral,Tell me about explaining a complex finding to a non-technical audience. How did you structure it?
+data-analyst-08,data-analyst,Data Analyst,Communication of insight,situational,Your result contradicts what the VP believes. How do you present it?
+data-analyst-09,data-analyst,Data Analyst,Prioritization and ownership,behavioral,Describe a time you had more requests than capacity. How did you triage?
+data-analyst-10,data-analyst,Data Analyst,Prioritization and ownership,situational,Two teams each claim their request is the top priority. What do you do?
+data-analyst-11,data-analyst,Data Analyst,Business understanding,behavioral,Describe a metric you helped define. What were its weaknesses?
+data-analyst-12,data-analyst,Data Analyst,Analytical rigor,situational,How would you test whether a new onboarding flow improved retention? What could mislead you?
+sales-development-rep-01,sales-development-rep,Sales Development Representative (SDR),Resilience and coachability,behavioral,Tell me about a stretch where you missed your numbers. What did you change?
+sales-development-rep-02,sales-development-rep,Sales Development Representative (SDR),Resilience and coachability,situational,"After 40 cold calls with no meetings booked, what do you do with the next 40?"
+sales-development-rep-03,sales-development-rep,Sales Development Representative (SDR),Prospecting and research,behavioral,Walk me through how you research a prospect before reaching out. Give a recent example.
+sales-development-rep-04,sales-development-rep,Sales Development Representative (SDR),Prospecting and research,situational,You get a list of 200 accounts for the week. How do you decide who gets personalized outreach?
+sales-development-rep-05,sales-development-rep,Sales Development Representative (SDR),Communication and persuasion,behavioral,Describe a time you turned a cold prospect into a conversation. What did you say first?
+sales-development-rep-06,sales-development-rep,Sales Development Representative (SDR),Communication and persuasion,situational,A prospect says 'we already use a competitor'. Role-play your response.
+sales-development-rep-07,sales-development-rep,Sales Development Representative (SDR),Activity discipline and metrics,behavioral,What activity and conversion metrics did you track in your last role and how did you use them?
+sales-development-rep-08,sales-development-rep,Sales Development Representative (SDR),Activity discipline and metrics,situational,Your connect rate is fine but meetings booked are low. What do you investigate?
+sales-development-rep-09,sales-development-rep,Sales Development Representative (SDR),Handoff and teamwork,behavioral,Tell me about working with an account executive to hand off a lead. What made the handoff succeed or fail?
+sales-development-rep-10,sales-development-rep,Sales Development Representative (SDR),Handoff and teamwork,situational,An AE tells you your last three meetings were poor quality. How do you respond?
+sales-development-rep-11,sales-development-rep,Sales Development Representative (SDR),Communication and persuasion,behavioral,Tell me about the best outreach message you have written and why you think it worked.
+sales-development-rep-12,sales-development-rep,Sales Development Representative (SDR),Activity discipline and metrics,situational,You have 30 minutes before a big call block. How do you spend them?
+account-executive-01,account-executive,Account Executive (AE),Discovery and qualification,behavioral,Walk me through a deal where discovery changed your view of the opportunity.
+account-executive-02,account-executive,Account Executive (AE),Discovery and qualification,situational,A prospect wants a demo immediately but has not shared their problem. What do you do?
+account-executive-03,account-executive,Account Executive (AE),Negotiation and closing,behavioral,"Describe the hardest negotiation you have run. What did you give, what did you hold, and what was the outcome?"
+account-executive-04,account-executive,Account Executive (AE),Negotiation and closing,situational,The buyer asks for a 30 percent discount at quarter end. How do you respond?
+account-executive-05,account-executive,Account Executive (AE),Pipeline management,behavioral,How do you build and inspect your forecast? Give a recent example where a deal slipped.
+account-executive-06,account-executive,Account Executive (AE),Pipeline management,situational,You are at 60 percent of quota with three weeks left. What is your plan?
+account-executive-07,account-executive,Account Executive (AE),Stakeholder navigation,behavioral,Tell me about winning a deal with multiple decision-makers or a blocker.
+account-executive-08,account-executive,Account Executive (AE),Stakeholder navigation,situational,Your champion goes quiet two weeks before the expected close. What do you do?
+account-executive-09,account-executive,Account Executive (AE),Integrity and coachability,behavioral,Tell me about feedback from a manager that changed how you sell.
+account-executive-10,account-executive,Account Executive (AE),Integrity and coachability,situational,You realize your product does not fit a customer's need but they want to buy. What do you do?
+account-executive-11,account-executive,Account Executive (AE),Discovery and qualification,behavioral,Walk me through your sales cycle from first touch to signed contract for your best deal last year.
+account-executive-12,account-executive,Account Executive (AE),Stakeholder navigation,situational,How would you break into an account where a competitor is entrenched?
+customer-support-agent-01,customer-support-agent,Customer Support Agent,Empathy and tone,behavioral,Tell me about the most upset customer you have helped. What did you say and do?
+customer-support-agent-02,customer-support-agent,Customer Support Agent,Empathy and tone,situational,A customer writes in all caps that your product ruined their day. How do you open your reply?
+customer-support-agent-03,customer-support-agent,Customer Support Agent,Problem solving,behavioral,Describe a ticket where the cause was not obvious. How did you figure it out?
+customer-support-agent-04,customer-support-agent,Customer Support Agent,Problem solving,situational,A customer reports an error you cannot reproduce. What do you do?
+customer-support-agent-05,customer-support-agent,Customer Support Agent,Accuracy and process,behavioral,How do you make sure what you tell customers is correct and consistent?
+customer-support-agent-06,customer-support-agent,Customer Support Agent,Accuracy and process,situational,You are unsure about a policy and the customer is waiting on chat. What do you do?
+customer-support-agent-07,customer-support-agent,Customer Support Agent,Efficiency under volume,behavioral,Tell me about a high-volume day or week. How did you stay effective?
+customer-support-agent-08,customer-support-agent,Customer Support Agent,Efficiency under volume,situational,Your queue has 40 tickets and you are told to prioritize. What is your order?
+customer-support-agent-09,customer-support-agent,Customer Support Agent,Feedback and improvement,behavioral,Tell me about a time you got quality feedback you disagreed with.
+customer-support-agent-10,customer-support-agent,Customer Support Agent,Feedback and improvement,situational,You notice the same issue appearing in many tickets. What do you do?
+customer-support-agent-11,customer-support-agent,Customer Support Agent,Empathy and tone,situational,Rewrite this sentence in a friendlier tone: 'You did not follow the instructions.' (live exercise)
+customer-support-agent-12,customer-support-agent,Customer Support Agent,Empathy and tone,behavioral,Tell me about going beyond the script to help a customer.
+registered-nurse-01,registered-nurse,Registered Nurse (RN),Patient safety and clinical judgment,behavioral,Tell me about a time you noticed a patient's condition changing. What did you do and when?
+registered-nurse-02,registered-nurse,Registered Nurse (RN),Patient safety and clinical judgment,situational,A patient reports new chest discomfort while you are mid-medication pass. What are your priorities?
+registered-nurse-03,registered-nurse,Registered Nurse (RN),Communication and teamwork,behavioral,Describe a handoff you gave or received that went badly or well. What made the difference?
+registered-nurse-04,registered-nurse,Registered Nurse (RN),Communication and teamwork,situational,A physician gives an order you believe may be unsafe. What do you do?
+registered-nurse-05,registered-nurse,Registered Nurse (RN),Compassion and patient-centered care,behavioral,Tell me about caring for a distressed patient or family member.
+registered-nurse-06,registered-nurse,Registered Nurse (RN),Compassion and patient-centered care,situational,A family member is angry about wait times and is blocking care. How do you respond?
+registered-nurse-07,registered-nurse,Registered Nurse (RN),Time management and prioritization,behavioral,Describe your busiest shift. How did you prioritize?
+registered-nurse-08,registered-nurse,Registered Nurse (RN),Time management and prioritization,situational,You have five patients needing attention at the same time. How do you decide the order?
+registered-nurse-09,registered-nurse,Registered Nurse (RN),Accountability and ethics,behavioral,Tell me about a mistake or near miss you were involved in. What happened afterwards?
+registered-nurse-10,registered-nurse,Registered Nurse (RN),Accountability and ethics,situational,You see a colleague skip a required safety check. What do you do?
+registered-nurse-11,registered-nurse,Registered Nurse (RN),Accountability and ethics,behavioral,How do you stay current with clinical practice and policy changes?
+registered-nurse-12,registered-nurse,Registered Nurse (RN),Compassion and patient-centered care,situational,Describe how you educate a patient who is newly diagnosed with diabetes.
+warehouse-associate-01,warehouse-associate,Warehouse Associate,Safety mindset,behavioral,Tell me about a time you saw an unsafe situation at work. What did you do?
+warehouse-associate-02,warehouse-associate,Warehouse Associate,Safety mindset,situational,A coworker is carrying a heavy box without the required equipment. What do you do?
+warehouse-associate-03,warehouse-associate,Warehouse Associate,Reliability and attendance,behavioral,Describe your attendance record. What do you do when something threatens your shift?
+warehouse-associate-04,warehouse-associate,Warehouse Associate,Reliability and attendance,situational,You are scheduled for a Saturday shift and a friend invites you on a trip. What do you do?
+warehouse-associate-05,warehouse-associate,Warehouse Associate,Accuracy and attention to detail,behavioral,Tell me about a time you caught an error in an order or count.
+warehouse-associate-06,warehouse-associate,Warehouse Associate,Accuracy and attention to detail,situational,You find a pallet label that does not match the paperwork. What do you do?
+warehouse-associate-07,warehouse-associate,Warehouse Associate,Pace and physical stamina,behavioral,Describe a high-volume period. How did you keep up pace and quality?
+warehouse-associate-08,warehouse-associate,Warehouse Associate,Pace and physical stamina,situational,It is peak season and targets increase. How do you manage?
+warehouse-associate-09,warehouse-associate,Warehouse Associate,Teamwork,behavioral,Tell me about working with a team to finish a job on time.
+warehouse-associate-10,warehouse-associate,Warehouse Associate,Teamwork,situational,A new teammate is struggling to learn the pick process. How do you help?
+warehouse-associate-11,warehouse-associate,Warehouse Associate,Safety mindset,behavioral,Which equipment have you operated and what certifications do you hold? (verify against records)
+warehouse-associate-12,warehouse-associate,Warehouse Associate,Accuracy and attention to detail,situational,What would you do if your scanner stopped working mid-shift?
+recruiter-01,recruiter,Recruiter (Talent Acquisition),Sourcing and pipeline,behavioral,Tell me about a hard-to-fill role. How did you build the pipeline?
+recruiter-02,recruiter,Recruiter (Talent Acquisition),Sourcing and pipeline,situational,You have two weeks to find 10 qualified candidates for a niche role. What is your plan?
+recruiter-03,recruiter,Recruiter (Talent Acquisition),Assessment and judgment,behavioral,Describe a time your read on a candidate differed from the hiring manager. What happened?
+recruiter-04,recruiter,Recruiter (Talent Acquisition),Assessment and judgment,situational,A candidate interviews well but their references are lukewarm. What do you do?
+recruiter-05,recruiter,Recruiter (Talent Acquisition),Stakeholder management,behavioral,How do you align a hiring manager on role requirements and timelines?
+recruiter-06,recruiter,Recruiter (Talent Acquisition),Stakeholder management,situational,A hiring manager keeps rejecting candidates without explanation. What do you do?
+recruiter-07,recruiter,Recruiter (Talent Acquisition),Candidate experience and fairness,behavioral,Tell me about a time you improved the candidate experience.
+recruiter-08,recruiter,Recruiter (Talent Acquisition),Candidate experience and fairness,situational,You notice interviewers asking inconsistent questions. How do you address it?
+recruiter-09,recruiter,Recruiter (Talent Acquisition),Ownership and metrics,behavioral,What recruiting metrics do you track and which ones moved because of your actions?
+recruiter-10,recruiter,Recruiter (Talent Acquisition),Ownership and metrics,situational,Time to fill is rising. How do you diagnose it?
+recruiter-11,recruiter,Recruiter (Talent Acquisition),Stakeholder management,situational,How do you close a candidate who has a competing offer?
+recruiter-12,recruiter,Recruiter (Talent Acquisition),Assessment and judgment,behavioral,Tell me about a time you declined to move a candidate forward even though the manager wanted to.
+product-manager-01,product-manager,Product Manager,Product sense and customer insight,behavioral,Tell me about a product decision you made based on customer research. What did you learn?
+product-manager-02,product-manager,Product Manager,Product sense and customer insight,situational,You see users abandoning onboarding at step three. How do you investigate?
+product-manager-03,product-manager,Product Manager,Prioritization and tradeoffs,behavioral,Describe a time you said no to an important stakeholder. How did you decide?
+product-manager-04,product-manager,Product Manager,Prioritization and tradeoffs,situational,You have capacity for one of three roadmap items. How do you choose?
+product-manager-05,product-manager,Product Manager,Execution and delivery,behavioral,Walk me through a launch you led. What went wrong and how did you handle it?
+product-manager-06,product-manager,Product Manager,Execution and delivery,situational,Engineering says the deadline is not feasible. What do you do?
+product-manager-07,product-manager,Product Manager,Data and measurement,behavioral,How did you define and measure success for a feature you shipped?
+product-manager-08,product-manager,Product Manager,Data and measurement,situational,Your A/B test shows a lift in one metric and a drop in another. What do you do?
+product-manager-09,product-manager,Product Manager,Leadership without authority,behavioral,Tell me about aligning a team that did not report to you.
+product-manager-10,product-manager,Product Manager,Leadership without authority,situational,Design and engineering disagree about the approach. How do you resolve it?
+product-manager-11,product-manager,Product Manager,Product sense and customer insight,situational,Describe a product you think is poorly designed. What would you change and how would you validate it?
+product-manager-12,product-manager,Product Manager,Data and measurement,behavioral,Tell me about a launch that failed to meet its goal. What did you learn?
+engineering-manager-01,engineering-manager,Engineering Manager,People development,behavioral,Tell me about an engineer you helped grow. What did you do and what changed?
+engineering-manager-02,engineering-manager,Engineering Manager,People development,situational,An engineer with strong output keeps being dismissive in code reviews. How do you handle it?
+engineering-manager-03,engineering-manager,Engineering Manager,Hiring and team building,behavioral,Describe how you built or changed a team. How did you decide who to hire?
+engineering-manager-04,engineering-manager,Engineering Manager,Hiring and team building,situational,You must hire two engineers in six weeks. How do you structure the process?
+engineering-manager-05,engineering-manager,Engineering Manager,Delivery and planning,behavioral,Tell me about a project that slipped. What did you do and what did you change afterwards?
+engineering-manager-06,engineering-manager,Engineering Manager,Delivery and planning,situational,Leadership wants a date for a project with large unknowns. What do you say?
+engineering-manager-07,engineering-manager,Engineering Manager,Technical judgment,behavioral,Describe a technical decision you had to make or arbitrate. How did you stay involved without micromanaging?
+engineering-manager-08,engineering-manager,Engineering Manager,Technical judgment,situational,Two senior engineers disagree about architecture. How do you decide?
+engineering-manager-09,engineering-manager,Engineering Manager,Managing up and across,behavioral,Tell me about a time you pushed back on a priority from above.
+engineering-manager-10,engineering-manager,Engineering Manager,Managing up and across,situational,Another team's delay is blocking yours. What do you do?
+engineering-manager-11,engineering-manager,Engineering Manager,People development,behavioral,Tell me about a time you had to manage out a low performer or let someone go.
+engineering-manager-12,engineering-manager,Engineering Manager,Delivery and planning,situational,How do you keep your team healthy during a long crunch?
+ux-designer-01,ux-designer,UX / Product Designer,Design process and research,behavioral,Walk me through a project from problem to launch. Where did research change your direction?
+ux-designer-02,ux-designer,UX / Product Designer,Design process and research,situational,You have one week and no research budget. How do you learn about users?
+ux-designer-03,ux-designer,UX / Product Designer,Craft and systems thinking,behavioral,Show me a design you are proud of and explain the decisions behind it.
+ux-designer-04,ux-designer,UX / Product Designer,Craft and systems thinking,situational,The team is adding a new component. How do you decide whether it belongs in the design system?
+ux-designer-05,ux-designer,UX / Product Designer,Collaboration with engineering and product,behavioral,Tell me about a time engineering said your design was not feasible.
+ux-designer-06,ux-designer,UX / Product Designer,Collaboration with engineering and product,situational,A PM wants to ship a feature with a known usability problem. What do you do?
+ux-designer-07,ux-designer,UX / Product Designer,Feedback and critique,behavioral,Describe feedback that significantly changed your design.
+ux-designer-08,ux-designer,UX / Product Designer,Feedback and critique,situational,A stakeholder dislikes your design but cannot say why. How do you proceed?
+ux-designer-09,ux-designer,UX / Product Designer,Accessibility and inclusion,behavioral,How do you consider accessibility in your work? Give an example.
+ux-designer-10,ux-designer,UX / Product Designer,Accessibility and inclusion,situational,How would you test a flow for users with low vision?
+ux-designer-11,ux-designer,UX / Product Designer,Design process and research,behavioral,How did you measure whether a design worked after launch?
+ux-designer-12,ux-designer,UX / Product Designer,Design process and research,situational,Redesign the sign-up form for a service with a high drop-off. What do you do first?
+marketing-manager-01,marketing-manager,Marketing Manager,Strategy and prioritization,behavioral,Tell me about a campaign you planned from scratch. How did you decide on channels and budget?
+marketing-manager-02,marketing-manager,Marketing Manager,Strategy and prioritization,situational,You have half the budget you asked for. What do you cut?
+marketing-manager-03,marketing-manager,Marketing Manager,Analytical thinking,behavioral,Describe a campaign that underperformed. How did you diagnose it?
+marketing-manager-04,marketing-manager,Marketing Manager,Analytical thinking,situational,Leads are up but pipeline is flat. What do you investigate?
+marketing-manager-05,marketing-manager,Marketing Manager,Creativity and messaging,behavioral,Tell me about a message or creative idea that significantly outperformed. Why?
+marketing-manager-06,marketing-manager,Marketing Manager,Creativity and messaging,situational,Write a positioning statement for a product you know. Talk me through it.
+marketing-manager-07,marketing-manager,Marketing Manager,Cross-functional collaboration,behavioral,Tell me about working with sales to improve lead quality.
+marketing-manager-08,marketing-manager,Marketing Manager,Cross-functional collaboration,situational,Sales says marketing leads are poor. How do you respond?
+marketing-manager-09,marketing-manager,Marketing Manager,Ownership and results,behavioral,"What results did you own last year, in numbers?"
+marketing-manager-10,marketing-manager,Marketing Manager,Ownership and results,situational,A major channel stops working suddenly. What do you do?
+marketing-manager-11,marketing-manager,Marketing Manager,Strategy and prioritization,situational,How do you decide when to stop a channel or campaign?
+marketing-manager-12,marketing-manager,Marketing Manager,Analytical thinking,behavioral,Describe an experiment you ran. What was the hypothesis and result?
+accountant-01,accountant,Accountant,Technical accuracy,behavioral,Tell me about a complex accounting issue you resolved. How did you research it?
+accountant-02,accountant,Accountant,Technical accuracy,situational,A revenue transaction does not fit your usual treatment. How do you determine the correct approach?
+accountant-03,accountant,Accountant,Attention to detail and controls,behavioral,Describe a time you found an error before it reached the financial statements.
+accountant-04,accountant,Accountant,Attention to detail and controls,situational,You notice a recurring reconciliation variance of a small amount. What do you do?
+accountant-05,accountant,Accountant,Deadlines and close process,behavioral,Walk me through your role in month-end close. What did you improve?
+accountant-06,accountant,Accountant,Deadlines and close process,situational,Two deadlines collide at close. What do you do?
+accountant-07,accountant,Accountant,Integrity and ethics,behavioral,Tell me about a time you were pressured to change a number or treatment.
+accountant-08,accountant,Accountant,Integrity and ethics,situational,A manager asks you to book an expense in the next period to hit a target. What do you do?
+accountant-09,accountant,Accountant,Communication,behavioral,Tell me about explaining a financial issue to a non-accountant.
+accountant-10,accountant,Accountant,Communication,situational,A department head disputes a charge. How do you handle it?
+accountant-11,accountant,Accountant,Deadlines and close process,behavioral,"Which systems have you used (ERP, spreadsheets) and what did you automate?"
+accountant-12,accountant,Accountant,Attention to detail and controls,situational,Walk through how you would reconcile a bank account that is out by a few thousand dollars.
+hr-generalist-01,hr-generalist,HR Generalist,Employee relations,behavioral,Tell me about a complaint you investigated. How did you handle it?
+hr-generalist-02,hr-generalist,HR Generalist,Employee relations,situational,An employee reports their manager for unfair treatment. What are your first steps?
+hr-generalist-03,hr-generalist,HR Generalist,Compliance knowledge,behavioral,Which employment laws do you apply most often and how do you stay current?
+hr-generalist-04,hr-generalist,HR Generalist,Compliance knowledge,situational,A manager wants to dismiss someone right after a leave request. What do you advise?
+hr-generalist-05,hr-generalist,HR Generalist,Confidentiality and judgment,behavioral,Describe a time you held sensitive information under pressure.
+hr-generalist-06,hr-generalist,HR Generalist,Confidentiality and judgment,situational,A leader asks for information about an employee they should not have. What do you do?
+hr-generalist-07,hr-generalist,HR Generalist,Partnering with managers,behavioral,Tell me about coaching a manager through a difficult situation.
+hr-generalist-08,hr-generalist,HR Generalist,Partnering with managers,situational,A manager wants you to just handle a performance issue for them. What do you say?
+hr-generalist-09,hr-generalist,HR Generalist,Process and program delivery,behavioral,"Describe a program or process you improved (onboarding, reviews, benefits)."
+hr-generalist-10,hr-generalist,HR Generalist,Process and program delivery,situational,You have a week to prepare for open enrollment. How do you plan?
+hr-generalist-11,hr-generalist,HR Generalist,Employee relations,situational,How do you balance employee advocacy with company risk?
+hr-generalist-12,hr-generalist,HR Generalist,Confidentiality and judgment,behavioral,Tell me about a time you had to deliver bad news to an employee.
+project-manager-01,project-manager,Project Manager,Planning and scope,behavioral,Tell me about a project you planned from kickoff. How did you define scope and milestones?
+project-manager-02,project-manager,Project Manager,Planning and scope,situational,A stakeholder asks for a major scope addition midway through. What do you do?
+project-manager-03,project-manager,Project Manager,Risk management,behavioral,Describe a risk that materialized. How did you handle it?
+project-manager-04,project-manager,Project Manager,Risk management,situational,You discover a dependency will be late. What do you do?
+project-manager-05,project-manager,Project Manager,Stakeholder communication,behavioral,How do you keep stakeholders informed? Give an example of a difficult update.
+project-manager-06,project-manager,Project Manager,Stakeholder communication,situational,The sponsor wants a green status but you see problems. How do you report it?
+project-manager-07,project-manager,Project Manager,Leading without authority,behavioral,Tell me about getting a team to deliver when you did not manage them.
+project-manager-08,project-manager,Project Manager,Leading without authority,situational,A team member keeps missing commitments. What do you do?
+project-manager-09,project-manager,Project Manager,Delivery and learning,behavioral,Tell me about a project that failed or was cancelled. What did you learn?
+project-manager-10,project-manager,Project Manager,Delivery and learning,situational,Midway you realize the project will not meet its goal. What do you do?
+project-manager-11,project-manager,Project Manager,Planning and scope,behavioral,"Which tools and methods do you use (Agile, waterfall, hybrid) and why?"
+project-manager-12,project-manager,Project Manager,Delivery and learning,behavioral,How do you run a post-project review?
+customer-success-manager-01,customer-success-manager,Customer Success Manager,Onboarding and adoption,behavioral,Tell me about onboarding a customer who was slow to adopt. What did you do?
+customer-success-manager-02,customer-success-manager,Customer Success Manager,Onboarding and adoption,situational,A new customer has not logged in for three weeks. What do you do?
+customer-success-manager-03,customer-success-manager,Customer Success Manager,Retention and renewal,behavioral,Describe a renewal at risk. How did you handle it?
+customer-success-manager-04,customer-success-manager,Customer Success Manager,Retention and renewal,situational,A customer says they will not renew because of price. How do you respond?
+customer-success-manager-05,customer-success-manager,Customer Success Manager,Relationship building,behavioral,How do you build trust with executive stakeholders?
+customer-success-manager-06,customer-success-manager,Customer Success Manager,Relationship building,situational,Your champion leaves the customer company. What do you do?
+customer-success-manager-07,customer-success-manager,Customer Success Manager,Commercial awareness,behavioral,Tell me about an expansion you drove.
+customer-success-manager-08,customer-success-manager,Customer Success Manager,Commercial awareness,situational,How would you identify expansion opportunities in your book?
+customer-success-manager-09,customer-success-manager,Customer Success Manager,Cross-functional advocacy,behavioral,Tell me about advocating for a customer inside your company.
+customer-success-manager-10,customer-success-manager,Customer Success Manager,Cross-functional advocacy,situational,A customer demands a feature not on the roadmap. What do you do?
+customer-success-manager-11,customer-success-manager,Customer Success Manager,Retention and renewal,behavioral,What health metrics do you track and which predicts churn best for you?
+customer-success-manager-12,customer-success-manager,Customer Success Manager,Retention and renewal,behavioral,Tell me about a customer you lost and what you would do differently.
+sales-manager-01,sales-manager,Sales Manager,Coaching and development,behavioral,Tell me about a rep you coached from underperformance. What did you do?
+sales-manager-02,sales-manager,Sales Manager,Coaching and development,situational,A top performer ignores process. How do you manage them?
+sales-manager-03,sales-manager,Sales Manager,Forecasting and pipeline,behavioral,How do you run pipeline reviews and what makes your forecast accurate?
+sales-manager-04,sales-manager,Sales Manager,Forecasting and pipeline,situational,Your team is behind at mid-quarter. What do you do?
+sales-manager-05,sales-manager,Sales Manager,Hiring,behavioral,Describe how you hire sellers. What predicted success?
+sales-manager-06,sales-manager,Sales Manager,Hiring,situational,You need to hire quickly. How do you avoid mistakes?
+sales-manager-07,sales-manager,Sales Manager,Culture and accountability,behavioral,Tell me about handling a performance problem fairly.
+sales-manager-08,sales-manager,Sales Manager,Culture and accountability,situational,A rep is behind on quota but working hard. What do you do?
+sales-manager-09,sales-manager,Sales Manager,Strategy and cross-team work,behavioral,Tell me about a change you made to the sales process.
+sales-manager-10,sales-manager,Sales Manager,Strategy and cross-team work,situational,Marketing and sales disagree on lead handoff. How do you work it out?
+sales-manager-11,sales-manager,Sales Manager,Coaching and development,situational,How do you balance personal selling with managing?
+sales-manager-12,sales-manager,Sales Manager,Culture and accountability,behavioral,Tell me about letting someone go.
+financial-analyst-01,financial-analyst,Financial Analyst,Modeling and accuracy,behavioral,Walk me through a financial model you built. How did you check it?
+financial-analyst-02,financial-analyst,Financial Analyst,Modeling and accuracy,situational,A forecast model gives an output that seems too high. What do you check?
+financial-analyst-03,financial-analyst,Financial Analyst,Business partnering,behavioral,Tell me about a recommendation you made that changed a decision.
+financial-analyst-04,financial-analyst,Financial Analyst,Business partnering,situational,A budget owner pushes back on your numbers. How do you respond?
+financial-analyst-05,financial-analyst,Financial Analyst,Communication,behavioral,Describe presenting financial results to a non-finance audience.
+financial-analyst-06,financial-analyst,Financial Analyst,Communication,situational,You have five minutes to explain a variance to executives. How do you structure it?
+financial-analyst-07,financial-analyst,Financial Analyst,Attention to detail,behavioral,Tell me about catching a material error.
+financial-analyst-08,financial-analyst,Financial Analyst,Attention to detail,situational,You find an error after the numbers were sent. What do you do?
+financial-analyst-09,financial-analyst,Financial Analyst,Prioritization,behavioral,Describe handling competing deadlines during budget season.
+financial-analyst-10,financial-analyst,Financial Analyst,Prioritization,situational,Two executives ask for urgent analyses. What do you do?
+financial-analyst-11,financial-analyst,Financial Analyst,Modeling and accuracy,situational,How do you decide which assumptions drive a forecast most?
+financial-analyst-12,financial-analyst,Financial Analyst,Business partnering,behavioral,What are the main drivers of margin in a business you know well?
+administrative-assistant-01,administrative-assistant,Administrative Assistant,Organization and prioritization,behavioral,Describe how you manage a day with many competing requests.
+administrative-assistant-02,administrative-assistant,Administrative Assistant,Organization and prioritization,situational,Three people each say their request is urgent. How do you decide?
+administrative-assistant-03,administrative-assistant,Administrative Assistant,Discretion and judgment,behavioral,Tell me about handling confidential information.
+administrative-assistant-04,administrative-assistant,Administrative Assistant,Discretion and judgment,situational,You overhear sensitive news about a layoff. A colleague asks what you know. What do you do?
+administrative-assistant-05,administrative-assistant,Administrative Assistant,Communication,behavioral,Tell me about writing or speaking on behalf of an executive.
+administrative-assistant-06,administrative-assistant,Administrative Assistant,Communication,situational,An executive asks you to decline a meeting with a key client. How do you word it?
+administrative-assistant-07,administrative-assistant,Administrative Assistant,Initiative and problem solving,behavioral,Describe a time you fixed a problem before anyone asked.
+administrative-assistant-08,administrative-assistant,Administrative Assistant,Initiative and problem solving,situational,The travel booking falls through the night before a trip. What do you do?
+administrative-assistant-09,administrative-assistant,Administrative Assistant,Technology and accuracy,behavioral,Which tools do you use daily and how do you avoid errors?
+administrative-assistant-10,administrative-assistant,Administrative Assistant,Technology and accuracy,situational,You find a double-booked calendar for a leader. What do you do?
+administrative-assistant-11,administrative-assistant,Administrative Assistant,Discretion and judgment,behavioral,Tell me about a time you had to say no to a senior person.
+administrative-assistant-12,administrative-assistant,Administrative Assistant,Organization and prioritization,situational,How would you organize an offsite for 40 people on a small budget?
+retail-associate-01,retail-associate,Retail Sales Associate,Customer service,behavioral,Tell me about helping a customer who was frustrated or unsure.
+retail-associate-02,retail-associate,Retail Sales Associate,Customer service,situational,A customer is upset about a return outside the policy window. What do you do?
+retail-associate-03,retail-associate,Retail Sales Associate,Reliability and punctuality,behavioral,Describe your attendance and how you handle schedule changes.
+retail-associate-04,retail-associate,Retail Sales Associate,Reliability and punctuality,situational,You are asked to stay late on short notice. How do you respond?
+retail-associate-05,retail-associate,Retail Sales Associate,Honesty and cash handling,behavioral,Tell me about handling money or inventory accurately.
+retail-associate-06,retail-associate,Retail Sales Associate,Honesty and cash handling,situational,Your register is off by 20 dollars at close. What do you do?
+retail-associate-07,retail-associate,Retail Sales Associate,Teamwork,behavioral,Tell me about a time you helped a coworker during a rush.
+retail-associate-08,retail-associate,Retail Sales Associate,Teamwork,situational,The store is short-staffed and the line is long. What do you do?
+retail-associate-09,retail-associate,Retail Sales Associate,Sales mindset,behavioral,Describe a time you helped a customer find the right product.
+retail-associate-10,retail-associate,Retail Sales Associate,Sales mindset,situational,A customer says they are just browsing. How do you approach them?
+retail-associate-11,retail-associate,Retail Sales Associate,Reliability and punctuality,behavioral,How do you stay positive during a slow or very busy shift?
+retail-associate-12,retail-associate,Retail Sales Associate,Honesty and cash handling,situational,You see someone concealing merchandise. What do you do?
+restaurant-server-01,restaurant-server,Restaurant Server,Hospitality and communication,behavioral,Tell me about a guest experience you turned around.
+restaurant-server-02,restaurant-server,Restaurant Server,Hospitality and communication,situational,A guest says the dish is not what they expected. What do you do?
+restaurant-server-03,restaurant-server,Restaurant Server,Multitasking under pressure,behavioral,Describe your busiest shift. How did you manage tables?
+restaurant-server-04,restaurant-server,Restaurant Server,Multitasking under pressure,situational,You have five tables sitting down at once. How do you sequence?
+restaurant-server-05,restaurant-server,Restaurant Server,Menu and allergy knowledge,behavioral,How do you learn a menu? How do you handle allergy questions?
+restaurant-server-06,restaurant-server,Restaurant Server,Menu and allergy knowledge,situational,A guest says they have a severe nut allergy. What do you do?
+restaurant-server-07,restaurant-server,Restaurant Server,Teamwork,behavioral,Tell me about working with kitchen and bar staff under pressure.
+restaurant-server-08,restaurant-server,Restaurant Server,Teamwork,situational,A cook is behind and your table is waiting. What do you do?
+restaurant-server-09,restaurant-server,Restaurant Server,Reliability and honesty,behavioral,How do you handle cash and tips? What is your attendance record?
+restaurant-server-10,restaurant-server,Restaurant Server,Reliability and honesty,situational,You realize you undercharged a table. What do you do?
+restaurant-server-11,restaurant-server,Restaurant Server,Hospitality and communication,situational,How do you recommend dishes without being pushy?
+restaurant-server-12,restaurant-server,Restaurant Server,Hospitality and communication,behavioral,Tell me about a difficult guest and how you responded.
+truck-driver-01,truck-driver,Commercial Truck Driver,Safety and compliance,behavioral,Tell me about your safety record. Describe a situation where you chose safety over schedule.
+truck-driver-02,truck-driver,Commercial Truck Driver,Safety and compliance,situational,You are near your hours-of-service limit and the delivery is late. What do you do?
+truck-driver-03,truck-driver,Commercial Truck Driver,Reliability and time management,behavioral,Describe how you plan a long route and handle delays.
+truck-driver-04,truck-driver,Commercial Truck Driver,Reliability and time management,situational,Heavy weather closes your route. What is your plan?
+truck-driver-05,truck-driver,Commercial Truck Driver,Vehicle care and inspection,behavioral,Walk me through your pre-trip inspection.
+truck-driver-06,truck-driver,Commercial Truck Driver,Vehicle care and inspection,situational,You notice a brake issue during the trip. What do you do?
+truck-driver-07,truck-driver,Commercial Truck Driver,Communication and customer handling,behavioral,Tell me about a delivery dispute and how you solved it.
+truck-driver-08,truck-driver,Commercial Truck Driver,Communication and customer handling,situational,The receiver refuses a load. What do you do?
+truck-driver-09,truck-driver,Commercial Truck Driver,Integrity and record keeping,behavioral,How do you keep logs and paperwork accurate?
+truck-driver-10,truck-driver,Commercial Truck Driver,Integrity and record keeping,situational,You realize you made an error in your log. What do you do?
+truck-driver-11,truck-driver,Commercial Truck Driver,Safety and compliance,behavioral,How do you manage fatigue on long hauls?
+truck-driver-12,truck-driver,Commercial Truck Driver,Safety and compliance,behavioral,Tell me about a close call and what you learned.
+teacher-01,teacher,K-12 Teacher,Classroom management,behavioral,Describe how you set expectations and handle disruptions.
+teacher-02,teacher,K-12 Teacher,Classroom management,situational,A student repeatedly disrupts class. What do you do?
+teacher-03,teacher,K-12 Teacher,Instruction and differentiation,behavioral,Tell me about a lesson you designed for students at different levels.
+teacher-04,teacher,K-12 Teacher,Instruction and differentiation,situational,Half your class did not master today's concept. What do you do tomorrow?
+teacher-05,teacher,K-12 Teacher,Family and colleague communication,behavioral,Tell me about working with a difficult parent or guardian.
+teacher-06,teacher,K-12 Teacher,Family and colleague communication,situational,A parent disputes a grade. How do you respond?
+teacher-07,teacher,K-12 Teacher,Student care and inclusion,behavioral,Describe supporting a student with unique needs.
+teacher-08,teacher,K-12 Teacher,Student care and inclusion,situational,You suspect a student is struggling at home. What do you do?
+teacher-09,teacher,K-12 Teacher,Reflection and growth,behavioral,What feedback changed your teaching?
+teacher-10,teacher,K-12 Teacher,Reflection and growth,situational,A lesson flops. What do you do next?
+teacher-11,teacher,K-12 Teacher,Instruction and differentiation,behavioral,How do you measure student progress beyond tests?
+teacher-12,teacher,K-12 Teacher,Instruction and differentiation,situational,How do you integrate technology without losing focus?
+field-service-technician-01,field-service-technician,Field Service Technician,Technical troubleshooting,behavioral,Tell me about a hard fault you diagnosed on site.
+field-service-technician-02,field-service-technician,Field Service Technician,Technical troubleshooting,situational,A unit fails intermittently and you cannot reproduce it. What do you do?
+field-service-technician-03,field-service-technician,Field Service Technician,Safety and procedure,behavioral,Describe a time you followed a safety procedure that cost time.
+field-service-technician-04,field-service-technician,Field Service Technician,Safety and procedure,situational,A customer asks you to skip a lockout step. What do you do?
+field-service-technician-05,field-service-technician,Field Service Technician,Customer communication,behavioral,Tell me about explaining a technical issue to a non-technical customer.
+field-service-technician-06,field-service-technician,Field Service Technician,Customer communication,situational,You find the repair will cost more than quoted. What do you do?
+field-service-technician-07,field-service-technician,Field Service Technician,Time and route management,behavioral,How do you plan a day with several calls?
+field-service-technician-08,field-service-technician,Field Service Technician,Time and route management,situational,A job runs long and you will miss the next appointment. What do you do?
+field-service-technician-09,field-service-technician,Field Service Technician,Documentation,behavioral,How do you record work and parts used?
+field-service-technician-10,field-service-technician,Field Service Technician,Documentation,situational,You used a part not logged. What do you do?
+field-service-technician-11,field-service-technician,Field Service Technician,Technical troubleshooting,behavioral,"Which tools, systems or certifications are you most confident with?"
+field-service-technician-12,field-service-technician,Field Service Technician,Technical troubleshooting,behavioral,Tell me about a time you had to learn a new product quickly.
+devops-engineer-01,devops-engineer,DevOps / Site Reliability Engineer,Reliability and incident response,behavioral,Tell me about the worst incident you handled. What was your role and what changed after?
+devops-engineer-02,devops-engineer,DevOps / Site Reliability Engineer,Reliability and incident response,situational,An alert fires at 3 a.m. for elevated error rates. What are your first steps?
+devops-engineer-03,devops-engineer,DevOps / Site Reliability Engineer,Automation and infrastructure,behavioral,Describe automation you built that saved time or reduced risk.
+devops-engineer-04,devops-engineer,DevOps / Site Reliability Engineer,Automation and infrastructure,situational,A manual deployment step keeps causing errors. What do you do?
+devops-engineer-05,devops-engineer,DevOps / Site Reliability Engineer,Security and risk awareness,behavioral,Describe a security issue you found or handled.
+devops-engineer-06,devops-engineer,DevOps / Site Reliability Engineer,Security and risk awareness,situational,A secret was committed to a repository. What do you do?
+devops-engineer-07,devops-engineer,DevOps / Site Reliability Engineer,Collaboration with developers,behavioral,Tell me about working with a team that resisted a change.
+devops-engineer-08,devops-engineer,DevOps / Site Reliability Engineer,Collaboration with developers,situational,Developers want to deploy on Fridays. How do you respond?
+devops-engineer-09,devops-engineer,DevOps / Site Reliability Engineer,Observability and capacity,behavioral,How do you decide what to monitor and alert on?
+devops-engineer-10,devops-engineer,DevOps / Site Reliability Engineer,Observability and capacity,situational,Alerts are noisy and the team ignores them. What do you do?
+devops-engineer-11,devops-engineer,DevOps / Site Reliability Engineer,Automation and infrastructure,behavioral,Walk me through your CI/CD pipeline design.
+devops-engineer-12,devops-engineer,DevOps / Site Reliability Engineer,Reliability and incident response,situational,How would you migrate a service with minimal downtime?
+data-scientist-01,data-scientist,Data Scientist,Statistical and ML fundamentals,behavioral,Tell me about a model you built. How did you choose and validate it?
+data-scientist-02,data-scientist,Data Scientist,Statistical and ML fundamentals,situational,Your model has great accuracy on the test set but poor results in production. What do you check?
+data-scientist-03,data-scientist,Data Scientist,Problem framing,behavioral,Describe a time you reframed a vague business request.
+data-scientist-04,data-scientist,Data Scientist,Problem framing,situational,Stakeholders ask for AI to reduce churn. How do you begin?
+data-scientist-05,data-scientist,Data Scientist,Experimentation,behavioral,Tell me about an experiment you designed. What could have gone wrong?
+data-scientist-06,data-scientist,Data Scientist,Experimentation,situational,How do you decide sample size and duration for a test?
+data-scientist-07,data-scientist,Data Scientist,Communication,behavioral,Tell me about explaining model limits to non-technical leaders.
+data-scientist-08,data-scientist,Data Scientist,Communication,situational,A model flags certain groups more often. What do you do?
+data-scientist-09,data-scientist,Data Scientist,Engineering and reproducibility,behavioral,How do you make your work reproducible and maintainable?
+data-scientist-10,data-scientist,Data Scientist,Engineering and reproducibility,situational,You must hand off a notebook to engineering. How do you prepare it?
+data-scientist-11,data-scientist,Data Scientist,Statistical and ML fundamentals,behavioral,Describe a modeling approach you rejected and why.
+data-scientist-12,data-scientist,Data Scientist,Statistical and ML fundamentals,situational,How do you handle missing or biased training data?
+operations-manager-01,operations-manager,Operations Manager,Process improvement,behavioral,Tell me about a process you improved. What was the result?
+operations-manager-02,operations-manager,Operations Manager,Process improvement,situational,Throughput drops 15 percent for no obvious reason. How do you find out why?
+operations-manager-03,operations-manager,Operations Manager,People leadership,behavioral,Describe managing a team through a difficult period.
+operations-manager-04,operations-manager,Operations Manager,People leadership,situational,A strong employee keeps missing shifts. What do you do?
+operations-manager-05,operations-manager,Operations Manager,Planning and resource allocation,behavioral,How do you plan staffing and capacity?
+operations-manager-06,operations-manager,Operations Manager,Planning and resource allocation,situational,Demand spikes by 30 percent next month. What is your plan?
+operations-manager-07,operations-manager,Operations Manager,Quality and safety,behavioral,Tell me about a quality or safety issue you handled.
+operations-manager-08,operations-manager,Operations Manager,Quality and safety,situational,You find a recurring defect traced to a shortcut. What do you do?
+operations-manager-09,operations-manager,Operations Manager,Budget and metrics,behavioral,Which KPIs do you track and how do you use them?
+operations-manager-10,operations-manager,Operations Manager,Budget and metrics,situational,You must cut costs 10 percent. Where do you start?
+operations-manager-11,operations-manager,Operations Manager,Process improvement,behavioral,Tell me about a decision that went badly. What did you change?
+operations-manager-12,operations-manager,Operations Manager,People leadership,situational,How do you communicate change to a skeptical team?
