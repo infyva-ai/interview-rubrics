@@ -2,7 +2,9 @@
 
 ![Structured Interview Rubrics and Question Bank, made by Infyva](assets/social-card.png)
 
-Free, MIT-licensed interview questions, 1 to 5 anchored scoring rubrics, and red and green flags for 27 common roles, in Markdown, JSON and CSV. Copy them, adapt them, and use them in your own hiring process.
+**Website:** https://infyva-ai.github.io/interview-rubrics/ · **Data:** [JSON](data/interview-bank.json) · [CSV](data/questions.csv) · **License:** MIT
+
+Free, MIT-licensed interview questions, 1 to 5 anchored scoring rubrics, and red and green flags for 35 common roles, in Markdown, JSON and CSV. Copy them, adapt them, and use them in your own hiring process.
 
 > Made by Infyva (https://infyva.ai) — try the free question generator https://www.infyva.ai/tools/interview-question-generator
 
@@ -21,9 +23,16 @@ The opposite is the unstructured interview: a free-flowing conversation where ea
 
 Validity figures are population estimates from meta-analyses. They say that structure helps on average, not that any one interview or score is accurate.
 
+## What's inside
+
+- **35 role rubrics**, each with 5 competencies, 12 interview questions (behavioral and situational), role-specific anchors for scores 5 and 1, and green and red flags.
+- **Two guides:** a [scoring guide](docs/scoring-guide.md) and a [guide to running a structured interview](docs/running-a-structured-interview.md).
+- **Machine-readable data:** every question and rubric in [JSON](data/interview-bank.json), and one row per question in [CSV](data/questions.csv), easy to load into a spreadsheet, an ATS template or a notebook.
+- **A browsable website:** https://infyva-ai.github.io/interview-rubrics/
+
 ## How to use this repository
 
-1. **Pick a role folder** from the table below and open its README.
+1. **Pick a role** from the table below and open its page, or browse the [website](https://infyva-ai.github.io/interview-rubrics/).
 2. **Choose 5 to 8 questions** that cover its competencies. Write the list down and use the same list for every candidate.
 3. **Brief interviewers** with the [scoring guide](docs/scoring-guide.md) and the [interview process guide](docs/running-a-structured-interview.md).
 4. **Take notes during the interview**, quoting what the candidate said. Score each competency right after the interview, before talking to other interviewers.
@@ -74,9 +83,33 @@ Each role README has role-specific anchors for 5 and 1.
 | DevOps / Site Reliability Engineer | 12 | [roles/devops-engineer](roles/devops-engineer/README.md) |
 | Data Scientist | 12 | [roles/data-scientist](roles/data-scientist/README.md) |
 | Operations Manager | 12 | [roles/operations-manager](roles/operations-manager/README.md) |
+| QA / Test Engineer | 12 | [roles/qa-engineer](roles/qa-engineer/README.md) |
+| Security Engineer | 12 | [roles/security-engineer](roles/security-engineer/README.md) |
+| Business Analyst | 12 | [roles/business-analyst](roles/business-analyst/README.md) |
+| Executive Assistant | 12 | [roles/executive-assistant](roles/executive-assistant/README.md) |
+| Account Manager | 12 | [roles/account-manager](roles/account-manager/README.md) |
+| Pharmacist | 12 | [roles/pharmacist](roles/pharmacist/README.md) |
+| Machine Learning Engineer | 12 | [roles/machine-learning-engineer](roles/machine-learning-engineer/README.md) |
+| Technical Support Engineer | 12 | [roles/technical-support-engineer](roles/technical-support-engineer/README.md) |
 
-**27 roles, 324 questions.**
+**35 roles, 420 questions.**
 <!-- ROLES:END -->
+
+## Use the data in your own tools
+
+```python
+import json
+bank = json.load(open("data/interview-bank.json", encoding="utf-8"))
+role = next(r for r in bank["roles"] if r["slug"] == "customer-support-agent")
+for q in role["questions"]:
+    print(q["id"], q["type"], q["question"])
+```
+
+```bash
+# Rebuild the role pages, data files and website after editing src/roles/*.txt
+python3 scripts/build.py
+pip install markdown && python3 scripts/build_site.py
+```
 
 ## Data files
 
