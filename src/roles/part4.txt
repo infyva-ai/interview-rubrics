@@ -1,0 +1,128 @@
+ROLE|qa-engineer|QA / Test Engineer|Manual and automated testing of web or mobile software
+C|Test design and coverage|Tell me about a feature where you found a serious bug that others had missed. How did you design the tests that caught it?|You are given a new password-reset flow and one day to test it. How do you decide what to test?|5: Breaks the feature into risks, covers happy paths, boundaries, errors and edge cases, and explains why each test matters.|1: Lists only the obvious happy path, or cannot explain how test cases were chosen.
+C|Automation and tooling|Describe a test suite you automated or improved. What did you automate first, and why?|Your regression suite takes three hours and fails randomly about once a week. What do you do?|5: Automates where it saves the most repeated effort, keeps tests independent and readable, and treats flaky tests as defects to fix.|1: Automates without a reason, or ignores flaky tests or simply reruns them.
+C|Bug reporting and communication|Tell me about a bug report you wrote that a developer pushed back on. What happened?|A developer says a bug you filed is "working as designed" two days before release. How do you handle it?|5: Writes clear steps, expected and actual results and evidence, and discusses disagreements with facts and the user impact.|1: Vague reports, takes pushback personally, or escalates without evidence.
+C|Quality mindset and risk|Describe a release you were worried about. What did you raise, and what was decided?|You find a medium-severity bug on release day. The team wants to ship. What do you do?|5: Weighs severity, likelihood and user impact, states the risk clearly, and respects that the release decision belongs to the team.|1: Treats every bug the same, blocks releases without reasoning, or stays silent about known risks.
+C|Curiosity and learning|Tell me about a testing technique or tool you learned on your own. How did you apply it?|You join a team whose product and stack are new to you. How do you get to useful testing in the first weeks?|5: Explores the product deliberately, learns the domain and tools, and turns that learning into better tests.|1: Waits to be told exactly what to test, or cannot give an example of learning.
+X|Walk me through how you would test an API endpoint that creates an order.|S|Test design and coverage
+X|Tell me about a time a bug escaped to production. What did you change afterwards?|B|Quality mindset and risk
+G|Asks about user impact and risk, not just pass or fail
+G|Describes steps to reproduce clearly and precisely
+G|Mentions exploratory testing alongside scripted tests
+G|Talks about preventing bugs, not only finding them
+R|Cannot explain the difference between severity and priority
+R|Blames developers for every escaped bug
+R|Sees testing as clicking through a checklist only
+R|No example of a bug they found themselves
+ROLE|security-engineer|Security Engineer|Application, cloud or product security
+C|Threat modeling and risk|Tell me about a system you threat modeled. What threats did you find, and what changed?|A team plans to launch a file-upload feature next month. How would you assess its security risks?|5: Identifies assets, entry points and realistic attackers, ranks risks by impact and likelihood, and proposes controls proportional to the risk.|1: Lists generic vulnerabilities without context, or treats every finding as equally critical.
+C|Technical depth|Describe a vulnerability you found or fixed. How did you confirm it and how was it fixed?|You see user input being placed directly into a database query in a code review. What do you tell the developer?|5: Explains the root cause accurately, shows how to reproduce it safely, and recommends a fix that addresses the cause.|1: Names tools or buzzwords without explaining the underlying issue, or suggests fixes that do not address the cause.
+C|Incident response|Tell me about a security incident you helped handle. What was your role?|An alert suggests a production server may be compromised. What are your first steps?|5: Contains first, preserves evidence, communicates clearly, and follows up with a review of what allowed the incident.|1: Rushes to fix without preserving evidence, hides the problem, or has no sense of priorities.
+C|Working with engineering teams|Tell me about a time you had to convince a team to fix a security issue they did not prioritize.|A product team says your security requirement will delay their launch by two weeks. What do you do?|5: Explains risk in business terms, offers practical alternatives, and builds habits like secure defaults and reviews.|1: Relies on authority or fear, blocks work without options, or treats developers as adversaries.
+C|Keeping current and ethics|How do you keep up with new vulnerabilities and attack techniques?|You discover a vulnerability in a third-party product your company uses. What do you do?|5: Follows trusted sources, practices within authorization, and handles disclosure responsibly.|1: No habit of learning, or describes testing systems without permission.
+X|Walk me through how you would secure secrets such as API keys in a CI/CD pipeline.|S|Technical depth
+X|Tell me about a security control you introduced that developers actually liked using. Why did it work?|B|Working with engineering teams
+G|Explains tradeoffs between security and usability or delivery speed
+G|Describes responsible disclosure or authorization boundaries without prompting
+G|Uses concrete examples with root causes and fixes
+G|Talks about prevention and secure defaults, not only detection
+R|Describes accessing systems without authorization
+R|Cannot explain a common vulnerability such as injection or XSS at a basic level
+R|Treats compliance checklists as the whole of security
+R|Dismisses developers' constraints entirely
+ROLE|business-analyst|Business Analyst|Requirements, process analysis and stakeholder work
+C|Requirements gathering|Tell me about a project where the stakeholders disagreed about what they needed. How did you get to clear requirements?|A stakeholder says "we need a new dashboard" but cannot say what decisions it should support. What do you do?|5: Asks about goals and users, separates needs from proposed solutions, and writes requirements others can verify.|1: Writes down requests as given, or cannot describe how requirements were confirmed.
+C|Analysis and problem solving|Describe a process you analyzed and improved. How did you find the problem?|Order processing takes twice as long as it did last year. How would you investigate?|5: Maps the current process, uses data and observation, finds root causes, and compares options.|1: Jumps to a solution, or relies on opinion without checking data or talking to the people doing the work.
+C|Data and documentation|Tell me about a report or analysis you built that changed a decision.|You are asked for a recommendation and the available data is incomplete. What do you do?|5: Uses data carefully, states assumptions and gaps, and documents findings so others can follow them.|1: Presents numbers without checking them, or hides uncertainty.
+C|Stakeholder communication|Tell me about a time you had to explain a technical constraint to a non-technical audience.|Two departments want conflicting changes to the same system. How do you handle it?|5: Adapts language to the audience, listens to each side, and helps the group agree on priorities.|1: Uses jargon without checking understanding, or avoids conflict until it escalates.
+C|Delivery and change|Describe a requirements change late in a project. How did you handle it?|Users resist a new process you helped design. What do you do?|5: Assesses the impact of change, manages scope openly, and supports adoption with training and feedback.|1: Accepts every change without assessing impact, or blames users for resistance.
+X|Walk me through how you would write acceptance criteria for a user story.|S|Requirements gathering
+X|Tell me about a time your analysis turned out to be wrong. What did you learn?|B|Analysis and problem solving
+G|Separates the business problem from the requested solution
+G|Mentions validating requirements with the people who will use the system
+G|Uses diagrams or process maps to clarify understanding
+G|States assumptions and limitations openly
+R|Cannot describe how they confirmed a requirement was correct
+R|Treats documentation as the end goal rather than a better outcome
+R|Blames stakeholders for unclear requests without describing how they clarified them
+R|No example of using data in a decision
+ROLE|executive-assistant|Executive Assistant|Supports senior leaders with calendars, travel, communication and coordination
+C|Organization and prioritization|Tell me about a week when several executives needed urgent help at the same time. How did you prioritize?|Your executive has two meetings booked at the same time, and both are important. What do you do?|5: Clarifies priorities with the executive, protects key commitments, and keeps a reliable system for tracking tasks.|1: Treats everything as equally urgent, or cannot describe a system for managing competing requests.
+C|Communication and discretion|Describe a time you handled sensitive or confidential information.|A colleague asks you about a confidential meeting on your executive's calendar. How do you respond?|5: Protects confidential information, communicates professionally with all levels, and uses judgment about what to share.|1: Shares confidential details casually, or communicates in a way that creates confusion.
+C|Anticipation and problem solving|Tell me about a problem you spotted and solved before your executive noticed it.|A flight is cancelled the night before an important client meeting in another city. What do you do?|5: Anticipates needs, prepares options in advance, and solves problems calmly with a clear plan.|1: Waits to be told every step, or panics without proposing options.
+C|Tools and accuracy|How do you keep calendars, travel and expenses accurate when details change often?|You notice an error in an expense report that has already been submitted. What do you do?|5: Uses tools and checklists carefully, double-checks details, and corrects mistakes quickly and openly.|1: Frequent careless errors, or hides mistakes.
+C|Stakeholder relationships|Tell me about building a good working relationship with a difficult colleague or external contact.|An executive from another team asks you to move your executive's meeting without explanation. What do you do?|5: Builds trust, is polite and firm, and represents the executive's priorities fairly.|1: Is dismissive or rude, or gives in to every request without checking.
+X|Walk me through how you would plan a multi-city business trip with meetings in each city.|S|Organization and prioritization
+X|Tell me about a time you improved a process for the team you supported.|B|Anticipation and problem solving
+G|Describes a concrete system for tracking tasks and follow-ups
+G|Shows judgment about confidentiality
+G|Gives examples of anticipating needs
+G|Stays calm when describing last-minute changes
+R|Cannot give an example of handling confidential information carefully
+R|Blames others for scheduling errors they owned
+R|No method for prioritizing competing requests
+R|Dismissive attitude toward routine tasks
+ROLE|account-manager|Account Manager|Manages and grows existing B2B customer accounts
+C|Relationship building|Tell me about a difficult client relationship you turned around.|A key contact at one of your accounts leaves the company. What do you do?|5: Builds relationships with several stakeholders, understands their goals, and earns trust through follow-through.|1: Relies on a single contact, or cannot describe how trust was built.
+C|Retention and customer health|Describe an account that was at risk of leaving. How did you spot it and what did you do?|A customer tells you they are evaluating a competitor before renewal. What do you do?|5: Watches usage and engagement signals, addresses the root cause, and involves the right internal teams early.|1: Notices risk only when the customer cancels, or responds with discounts alone.
+C|Growth and commercial skills|Tell me about an upsell or expansion you achieved. How did you identify the opportunity?|A customer asks for a discount at renewal and hints they may leave. How do you handle it?|5: Links growth to the customer's goals, prepares a clear business case, and negotiates without damaging the relationship.|1: Pushes products the customer does not need, or gives concessions without understanding the concern.
+C|Coordination and advocacy|Tell me about a time you had to push internally to get something done for a customer.|A customer reports a recurring product issue that engineering has not prioritized. What do you do?|5: Advocates for the customer with evidence, sets realistic expectations, and coordinates internal teams.|1: Promises things the company cannot deliver, or blames other teams to the customer.
+C|Organization and forecasting|How do you manage a portfolio of accounts with different needs and renewal dates?|You are asked to forecast renewals for next quarter. How do you build the forecast?|5: Keeps accurate records, plans renewals ahead of time, and forecasts based on evidence.|1: Relies on memory, or forecasts based on hope rather than account signals.
+X|Walk me through how you would run a quarterly business review with a strategic account.|S|Relationship building
+X|Tell me about a customer request you had to say no to. How did you handle it?|B|Coordination and advocacy
+G|Talks about customer outcomes and goals, not just revenue
+G|Describes specific signals used to judge account health
+G|Mentions working with customer success, support or product teams
+G|Gives concrete numbers or results where appropriate
+R|Blames customers for churn
+R|Cannot describe how they prepare for a renewal
+R|Overpromises to win deals
+R|No example of handling a difficult conversation
+ROLE|pharmacist|Pharmacist|Community or hospital pharmacy. Verify licensure and credentials separately.
+C|Patient safety and accuracy|Tell me about a prescription error you caught before it reached a patient. What alerted you?|A prescription has a dose that looks unusually high for the patient. What do you do?|5: Checks prescriptions systematically, verifies concerns with the prescriber, and puts patient safety first.|1: Dispenses without checking, or assumes someone else verified it.
+C|Clinical knowledge and judgment|Describe a time you recommended a change to a patient's medication therapy.|A patient asks whether they can take an over-the-counter cold medicine with their current prescriptions. How do you handle it?|5: Applies clinical knowledge, checks interactions and patient factors, and explains the reasoning.|1: Gives advice without checking, or cannot explain the reasoning.
+C|Patient communication and counseling|Tell me about a time you helped a patient who did not understand how to take their medication.|A patient is upset that their prescription is not ready and their insurance needs prior authorization. How do you respond?|5: Explains clearly in plain language, checks understanding, and stays calm and respectful.|1: Uses jargon, rushes counseling, or becomes defensive.
+C|Workflow and teamwork|Describe a busy shift and how you kept the work accurate.|A technician notices a possible error but is hesitant to raise it. How do you encourage the team to speak up?|5: Organizes workflow, delegates appropriately, and creates a team culture where safety concerns are raised.|1: Cannot prioritize under pressure, or discourages questions.
+C|Ethics and compliance|Tell me about a situation where you had to follow a regulation that was inconvenient.|You suspect a prescription may be fraudulent. What do you do?|5: Follows laws and professional standards, documents decisions, and raises concerns through proper channels.|1: Bends rules for convenience, or ignores warning signs.
+X|How do you keep your clinical knowledge current?|B|Clinical knowledge and judgment
+X|A patient reports a side effect from a new medication. What do you do?|S|Patient safety and accuracy
+G|Describes specific safety checks and verification steps
+G|Explains clinical reasoning clearly
+G|Shows empathy for patients in stressful situations
+G|Mentions documentation and reporting where relevant
+R|Dismisses the importance of double-checking
+R|Cannot describe how they would handle a suspected error
+R|Speaks about patients disrespectfully
+R|Treats regulations as obstacles rather than safeguards
+ROLE|machine-learning-engineer|Machine Learning Engineer|Builds, deploys and maintains ML models in production
+C|ML problem framing and modeling|Tell me about a machine learning problem you worked on from start to finish. How did you define success?|A team wants to predict customer churn. How would you approach the problem before training any model?|5: Clarifies the business goal, defines metrics that match it, sets a baseline, and chooses models for good reasons.|1: Starts with a complex model without defining the goal or a baseline.
+C|Data quality and evaluation|Describe a time data problems affected a model. How did you find and fix them?|Your model's offline accuracy is high, but users say its predictions are poor. What do you investigate?|5: Checks data quality, leakage and splits, evaluates on relevant slices, and compares against real-world behavior.|1: Trusts a single accuracy number, or ignores data issues.
+C|Deployment and production|Tell me about a model you deployed. How did you monitor it afterwards?|A model's performance slowly degrades over three months in production. What do you do?|5: Plans for serving, monitoring, drift detection, rollback and retraining, and understands latency and cost constraints.|1: Treats deployment as handing off a notebook, or has no plan for monitoring.
+C|Software engineering practices|Describe how you keep machine learning code reproducible and maintainable.|A teammate's experiment cannot be reproduced because the data and parameters were not recorded. What do you suggest?|5: Uses version control, testing, experiment tracking and code review, and writes code others can run.|1: Cannot reproduce their own results, or treats engineering practices as unnecessary.
+C|Communication and collaboration|Tell me about explaining a model's results or limitations to a non-technical stakeholder.|A product manager asks for a model that is "100% accurate". How do you respond?|5: Explains tradeoffs and limitations clearly, sets realistic expectations, and works well with product and data partners.|1: Overpromises, or cannot explain results outside technical terms.
+X|Walk me through how you would detect and handle data drift.|S|Deployment and production
+X|Tell me about a model you decided not to deploy. Why?|B|Data quality and evaluation
+G|Mentions baselines and appropriate evaluation metrics
+G|Talks about data leakage or train-test split issues without prompting
+G|Considers monitoring, drift and retraining
+G|Explains tradeoffs between model complexity, latency and cost
+R|Cannot explain how they evaluated a model
+R|Claims results without describing the data or baseline
+R|Ignores production constraints entirely
+R|Overstates what a model can do
+ROLE|technical-support-engineer|Technical Support Engineer|Supports developers or technical users of a software product
+C|Troubleshooting|Tell me about a difficult technical issue you diagnosed for a customer. How did you narrow it down?|A customer reports intermittent API errors that you cannot reproduce. What do you do?|5: Gathers logs, versions and steps to reproduce, forms hypotheses, and isolates the cause methodically.|1: Guesses, asks the customer to try random fixes, or escalates without investigation.
+C|Technical knowledge|Describe a time you had to learn a new part of the product or stack to solve a ticket.|A customer asks a question about a feature you have never used. How do you handle it?|5: Understands the product and underlying technology, reads code or docs when needed, and is honest about what they do not know.|1: Pretends to know, or cannot explain basic concepts they claim to use.
+C|Customer communication|Tell me about explaining a complex technical issue to a non-technical customer.|A customer is frustrated because their issue has been open for a week. How do you respond?|5: Explains clearly for the audience, sets expectations, and keeps the customer updated.|1: Uses jargon without checking understanding, or leaves customers without updates.
+C|Escalation and collaboration|Tell me about a bug you escalated to engineering. How did you present it?|Engineering says a reported bug is low priority, but the customer is blocked. What do you do?|5: Writes clear, reproducible bug reports, advocates with evidence, and keeps the customer informed.|1: Escalates without details, or blames engineering to the customer.
+C|Documentation and improvement|Tell me about documentation or tooling you created that reduced repeat tickets.|You notice the same integration question coming in every week. What do you do?|5: Documents solutions, improves knowledge bases, and feeds patterns back to product and engineering.|1: Solves each ticket in isolation and never documents.
+X|Walk me through how you would debug a webhook that a customer says is not arriving.|S|Troubleshooting
+X|Tell me about a time you were wrong about the cause of an issue. What did you learn?|B|Troubleshooting
+G|Asks for logs, versions and reproduction steps early
+G|Writes clear, structured explanations
+G|Mentions documenting solutions for reuse
+G|Shows patience with frustrated customers
+R|Blames the customer for technical issues
+R|Cannot describe a debugging method
+R|Escalates without gathering basic details
+R|Avoids saying "I don't know" when appropriate
