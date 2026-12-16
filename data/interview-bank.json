@@ -3862,6 +3862,1150 @@
         "No metrics",
         "Blames frontline staff"
       ]
+    },
+    {
+      "slug": "qa-engineer",
+      "title": "QA / Test Engineer",
+      "scope": "Manual and automated testing of web or mobile software",
+      "questions": [
+        {
+          "id": "qa-engineer-01",
+          "competency": "Test design and coverage",
+          "type": "behavioral",
+          "question": "Tell me about a feature where you found a serious bug that others had missed. How did you design the tests that caught it?"
+        },
+        {
+          "id": "qa-engineer-02",
+          "competency": "Test design and coverage",
+          "type": "situational",
+          "question": "You are given a new password-reset flow and one day to test it. How do you decide what to test?"
+        },
+        {
+          "id": "qa-engineer-03",
+          "competency": "Automation and tooling",
+          "type": "behavioral",
+          "question": "Describe a test suite you automated or improved. What did you automate first, and why?"
+        },
+        {
+          "id": "qa-engineer-04",
+          "competency": "Automation and tooling",
+          "type": "situational",
+          "question": "Your regression suite takes three hours and fails randomly about once a week. What do you do?"
+        },
+        {
+          "id": "qa-engineer-05",
+          "competency": "Bug reporting and communication",
+          "type": "behavioral",
+          "question": "Tell me about a bug report you wrote that a developer pushed back on. What happened?"
+        },
+        {
+          "id": "qa-engineer-06",
+          "competency": "Bug reporting and communication",
+          "type": "situational",
+          "question": "A developer says a bug you filed is \"working as designed\" two days before release. How do you handle it?"
+        },
+        {
+          "id": "qa-engineer-07",
+          "competency": "Quality mindset and risk",
+          "type": "behavioral",
+          "question": "Describe a release you were worried about. What did you raise, and what was decided?"
+        },
+        {
+          "id": "qa-engineer-08",
+          "competency": "Quality mindset and risk",
+          "type": "situational",
+          "question": "You find a medium-severity bug on release day. The team wants to ship. What do you do?"
+        },
+        {
+          "id": "qa-engineer-09",
+          "competency": "Curiosity and learning",
+          "type": "behavioral",
+          "question": "Tell me about a testing technique or tool you learned on your own. How did you apply it?"
+        },
+        {
+          "id": "qa-engineer-10",
+          "competency": "Curiosity and learning",
+          "type": "situational",
+          "question": "You join a team whose product and stack are new to you. How do you get to useful testing in the first weeks?"
+        },
+        {
+          "id": "qa-engineer-11",
+          "competency": "Test design and coverage",
+          "type": "situational",
+          "question": "Walk me through how you would test an API endpoint that creates an order."
+        },
+        {
+          "id": "qa-engineer-12",
+          "competency": "Quality mindset and risk",
+          "type": "behavioral",
+          "question": "Tell me about a time a bug escaped to production. What did you change afterwards?"
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "Test design and coverage",
+          "anchors": {
+            "5": "Breaks the feature into risks, covers happy paths, boundaries, errors and edge cases, and explains why each test matters.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Lists only the obvious happy path, or cannot explain how test cases were chosen."
+          }
+        },
+        {
+          "competency": "Automation and tooling",
+          "anchors": {
+            "5": "Automates where it saves the most repeated effort, keeps tests independent and readable, and treats flaky tests as defects to fix.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Automates without a reason, or ignores flaky tests or simply reruns them."
+          }
+        },
+        {
+          "competency": "Bug reporting and communication",
+          "anchors": {
+            "5": "Writes clear steps, expected and actual results and evidence, and discusses disagreements with facts and the user impact.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Vague reports, takes pushback personally, or escalates without evidence."
+          }
+        },
+        {
+          "competency": "Quality mindset and risk",
+          "anchors": {
+            "5": "Weighs severity, likelihood and user impact, states the risk clearly, and respects that the release decision belongs to the team.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Treats every bug the same, blocks releases without reasoning, or stays silent about known risks."
+          }
+        },
+        {
+          "competency": "Curiosity and learning",
+          "anchors": {
+            "5": "Explores the product deliberately, learns the domain and tools, and turns that learning into better tests.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Waits to be told exactly what to test, or cannot give an example of learning."
+          }
+        }
+      ],
+      "green_flags": [
+        "Asks about user impact and risk, not just pass or fail",
+        "Describes steps to reproduce clearly and precisely",
+        "Mentions exploratory testing alongside scripted tests",
+        "Talks about preventing bugs, not only finding them"
+      ],
+      "red_flags": [
+        "Cannot explain the difference between severity and priority",
+        "Blames developers for every escaped bug",
+        "Sees testing as clicking through a checklist only",
+        "No example of a bug they found themselves"
+      ]
+    },
+    {
+      "slug": "security-engineer",
+      "title": "Security Engineer",
+      "scope": "Application, cloud or product security",
+      "questions": [
+        {
+          "id": "security-engineer-01",
+          "competency": "Threat modeling and risk",
+          "type": "behavioral",
+          "question": "Tell me about a system you threat modeled. What threats did you find, and what changed?"
+        },
+        {
+          "id": "security-engineer-02",
+          "competency": "Threat modeling and risk",
+          "type": "situational",
+          "question": "A team plans to launch a file-upload feature next month. How would you assess its security risks?"
+        },
+        {
+          "id": "security-engineer-03",
+          "competency": "Technical depth",
+          "type": "behavioral",
+          "question": "Describe a vulnerability you found or fixed. How did you confirm it and how was it fixed?"
+        },
+        {
+          "id": "security-engineer-04",
+          "competency": "Technical depth",
+          "type": "situational",
+          "question": "You see user input being placed directly into a database query in a code review. What do you tell the developer?"
+        },
+        {
+          "id": "security-engineer-05",
+          "competency": "Incident response",
+          "type": "behavioral",
+          "question": "Tell me about a security incident you helped handle. What was your role?"
+        },
+        {
+          "id": "security-engineer-06",
+          "competency": "Incident response",
+          "type": "situational",
+          "question": "An alert suggests a production server may be compromised. What are your first steps?"
+        },
+        {
+          "id": "security-engineer-07",
+          "competency": "Working with engineering teams",
+          "type": "behavioral",
+          "question": "Tell me about a time you had to convince a team to fix a security issue they did not prioritize."
+        },
+        {
+          "id": "security-engineer-08",
+          "competency": "Working with engineering teams",
+          "type": "situational",
+          "question": "A product team says your security requirement will delay their launch by two weeks. What do you do?"
+        },
+        {
+          "id": "security-engineer-09",
+          "competency": "Keeping current and ethics",
+          "type": "behavioral",
+          "question": "How do you keep up with new vulnerabilities and attack techniques?"
+        },
+        {
+          "id": "security-engineer-10",
+          "competency": "Keeping current and ethics",
+          "type": "situational",
+          "question": "You discover a vulnerability in a third-party product your company uses. What do you do?"
+        },
+        {
+          "id": "security-engineer-11",
+          "competency": "Technical depth",
+          "type": "situational",
+          "question": "Walk me through how you would secure secrets such as API keys in a CI/CD pipeline."
+        },
+        {
+          "id": "security-engineer-12",
+          "competency": "Working with engineering teams",
+          "type": "behavioral",
+          "question": "Tell me about a security control you introduced that developers actually liked using. Why did it work?"
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "Threat modeling and risk",
+          "anchors": {
+            "5": "Identifies assets, entry points and realistic attackers, ranks risks by impact and likelihood, and proposes controls proportional to the risk.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Lists generic vulnerabilities without context, or treats every finding as equally critical."
+          }
+        },
+        {
+          "competency": "Technical depth",
+          "anchors": {
+            "5": "Explains the root cause accurately, shows how to reproduce it safely, and recommends a fix that addresses the cause.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Names tools or buzzwords without explaining the underlying issue, or suggests fixes that do not address the cause."
+          }
+        },
+        {
+          "competency": "Incident response",
+          "anchors": {
+            "5": "Contains first, preserves evidence, communicates clearly, and follows up with a review of what allowed the incident.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Rushes to fix without preserving evidence, hides the problem, or has no sense of priorities."
+          }
+        },
+        {
+          "competency": "Working with engineering teams",
+          "anchors": {
+            "5": "Explains risk in business terms, offers practical alternatives, and builds habits like secure defaults and reviews.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Relies on authority or fear, blocks work without options, or treats developers as adversaries."
+          }
+        },
+        {
+          "competency": "Keeping current and ethics",
+          "anchors": {
+            "5": "Follows trusted sources, practices within authorization, and handles disclosure responsibly.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "No habit of learning, or describes testing systems without permission."
+          }
+        }
+      ],
+      "green_flags": [
+        "Explains tradeoffs between security and usability or delivery speed",
+        "Describes responsible disclosure or authorization boundaries without prompting",
+        "Uses concrete examples with root causes and fixes",
+        "Talks about prevention and secure defaults, not only detection"
+      ],
+      "red_flags": [
+        "Describes accessing systems without authorization",
+        "Cannot explain a common vulnerability such as injection or XSS at a basic level",
+        "Treats compliance checklists as the whole of security",
+        "Dismisses developers' constraints entirely"
+      ]
+    },
+    {
+      "slug": "business-analyst",
+      "title": "Business Analyst",
+      "scope": "Requirements, process analysis and stakeholder work",
+      "questions": [
+        {
+          "id": "business-analyst-01",
+          "competency": "Requirements gathering",
+          "type": "behavioral",
+          "question": "Tell me about a project where the stakeholders disagreed about what they needed. How did you get to clear requirements?"
+        },
+        {
+          "id": "business-analyst-02",
+          "competency": "Requirements gathering",
+          "type": "situational",
+          "question": "A stakeholder says \"we need a new dashboard\" but cannot say what decisions it should support. What do you do?"
+        },
+        {
+          "id": "business-analyst-03",
+          "competency": "Analysis and problem solving",
+          "type": "behavioral",
+          "question": "Describe a process you analyzed and improved. How did you find the problem?"
+        },
+        {
+          "id": "business-analyst-04",
+          "competency": "Analysis and problem solving",
+          "type": "situational",
+          "question": "Order processing takes twice as long as it did last year. How would you investigate?"
+        },
+        {
+          "id": "business-analyst-05",
+          "competency": "Data and documentation",
+          "type": "behavioral",
+          "question": "Tell me about a report or analysis you built that changed a decision."
+        },
+        {
+          "id": "business-analyst-06",
+          "competency": "Data and documentation",
+          "type": "situational",
+          "question": "You are asked for a recommendation and the available data is incomplete. What do you do?"
+        },
+        {
+          "id": "business-analyst-07",
+          "competency": "Stakeholder communication",
+          "type": "behavioral",
+          "question": "Tell me about a time you had to explain a technical constraint to a non-technical audience."
+        },
+        {
+          "id": "business-analyst-08",
+          "competency": "Stakeholder communication",
+          "type": "situational",
+          "question": "Two departments want conflicting changes to the same system. How do you handle it?"
+        },
+        {
+          "id": "business-analyst-09",
+          "competency": "Delivery and change",
+          "type": "behavioral",
+          "question": "Describe a requirements change late in a project. How did you handle it?"
+        },
+        {
+          "id": "business-analyst-10",
+          "competency": "Delivery and change",
+          "type": "situational",
+          "question": "Users resist a new process you helped design. What do you do?"
+        },
+        {
+          "id": "business-analyst-11",
+          "competency": "Requirements gathering",
+          "type": "situational",
+          "question": "Walk me through how you would write acceptance criteria for a user story."
+        },
+        {
+          "id": "business-analyst-12",
+          "competency": "Analysis and problem solving",
+          "type": "behavioral",
+          "question": "Tell me about a time your analysis turned out to be wrong. What did you learn?"
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "Requirements gathering",
+          "anchors": {
+            "5": "Asks about goals and users, separates needs from proposed solutions, and writes requirements others can verify.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Writes down requests as given, or cannot describe how requirements were confirmed."
+          }
+        },
+        {
+          "competency": "Analysis and problem solving",
+          "anchors": {
+            "5": "Maps the current process, uses data and observation, finds root causes, and compares options.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Jumps to a solution, or relies on opinion without checking data or talking to the people doing the work."
+          }
+        },
+        {
+          "competency": "Data and documentation",
+          "anchors": {
+            "5": "Uses data carefully, states assumptions and gaps, and documents findings so others can follow them.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Presents numbers without checking them, or hides uncertainty."
+          }
+        },
+        {
+          "competency": "Stakeholder communication",
+          "anchors": {
+            "5": "Adapts language to the audience, listens to each side, and helps the group agree on priorities.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Uses jargon without checking understanding, or avoids conflict until it escalates."
+          }
+        },
+        {
+          "competency": "Delivery and change",
+          "anchors": {
+            "5": "Assesses the impact of change, manages scope openly, and supports adoption with training and feedback.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Accepts every change without assessing impact, or blames users for resistance."
+          }
+        }
+      ],
+      "green_flags": [
+        "Separates the business problem from the requested solution",
+        "Mentions validating requirements with the people who will use the system",
+        "Uses diagrams or process maps to clarify understanding",
+        "States assumptions and limitations openly"
+      ],
+      "red_flags": [
+        "Cannot describe how they confirmed a requirement was correct",
+        "Treats documentation as the end goal rather than a better outcome",
+        "Blames stakeholders for unclear requests without describing how they clarified them",
+        "No example of using data in a decision"
+      ]
+    },
+    {
+      "slug": "executive-assistant",
+      "title": "Executive Assistant",
+      "scope": "Supports senior leaders with calendars, travel, communication and coordination",
+      "questions": [
+        {
+          "id": "executive-assistant-01",
+          "competency": "Organization and prioritization",
+          "type": "behavioral",
+          "question": "Tell me about a week when several executives needed urgent help at the same time. How did you prioritize?"
+        },
+        {
+          "id": "executive-assistant-02",
+          "competency": "Organization and prioritization",
+          "type": "situational",
+          "question": "Your executive has two meetings booked at the same time, and both are important. What do you do?"
+        },
+        {
+          "id": "executive-assistant-03",
+          "competency": "Communication and discretion",
+          "type": "behavioral",
+          "question": "Describe a time you handled sensitive or confidential information."
+        },
+        {
+          "id": "executive-assistant-04",
+          "competency": "Communication and discretion",
+          "type": "situational",
+          "question": "A colleague asks you about a confidential meeting on your executive's calendar. How do you respond?"
+        },
+        {
+          "id": "executive-assistant-05",
+          "competency": "Anticipation and problem solving",
+          "type": "behavioral",
+          "question": "Tell me about a problem you spotted and solved before your executive noticed it."
+        },
+        {
+          "id": "executive-assistant-06",
+          "competency": "Anticipation and problem solving",
+          "type": "situational",
+          "question": "A flight is cancelled the night before an important client meeting in another city. What do you do?"
+        },
+        {
+          "id": "executive-assistant-07",
+          "competency": "Tools and accuracy",
+          "type": "behavioral",
+          "question": "How do you keep calendars, travel and expenses accurate when details change often?"
+        },
+        {
+          "id": "executive-assistant-08",
+          "competency": "Tools and accuracy",
+          "type": "situational",
+          "question": "You notice an error in an expense report that has already been submitted. What do you do?"
+        },
+        {
+          "id": "executive-assistant-09",
+          "competency": "Stakeholder relationships",
+          "type": "behavioral",
+          "question": "Tell me about building a good working relationship with a difficult colleague or external contact."
+        },
+        {
+          "id": "executive-assistant-10",
+          "competency": "Stakeholder relationships",
+          "type": "situational",
+          "question": "An executive from another team asks you to move your executive's meeting without explanation. What do you do?"
+        },
+        {
+          "id": "executive-assistant-11",
+          "competency": "Organization and prioritization",
+          "type": "situational",
+          "question": "Walk me through how you would plan a multi-city business trip with meetings in each city."
+        },
+        {
+          "id": "executive-assistant-12",
+          "competency": "Anticipation and problem solving",
+          "type": "behavioral",
+          "question": "Tell me about a time you improved a process for the team you supported."
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "Organization and prioritization",
+          "anchors": {
+            "5": "Clarifies priorities with the executive, protects key commitments, and keeps a reliable system for tracking tasks.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Treats everything as equally urgent, or cannot describe a system for managing competing requests."
+          }
+        },
+        {
+          "competency": "Communication and discretion",
+          "anchors": {
+            "5": "Protects confidential information, communicates professionally with all levels, and uses judgment about what to share.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Shares confidential details casually, or communicates in a way that creates confusion."
+          }
+        },
+        {
+          "competency": "Anticipation and problem solving",
+          "anchors": {
+            "5": "Anticipates needs, prepares options in advance, and solves problems calmly with a clear plan.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Waits to be told every step, or panics without proposing options."
+          }
+        },
+        {
+          "competency": "Tools and accuracy",
+          "anchors": {
+            "5": "Uses tools and checklists carefully, double-checks details, and corrects mistakes quickly and openly.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Frequent careless errors, or hides mistakes."
+          }
+        },
+        {
+          "competency": "Stakeholder relationships",
+          "anchors": {
+            "5": "Builds trust, is polite and firm, and represents the executive's priorities fairly.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Is dismissive or rude, or gives in to every request without checking."
+          }
+        }
+      ],
+      "green_flags": [
+        "Describes a concrete system for tracking tasks and follow-ups",
+        "Shows judgment about confidentiality",
+        "Gives examples of anticipating needs",
+        "Stays calm when describing last-minute changes"
+      ],
+      "red_flags": [
+        "Cannot give an example of handling confidential information carefully",
+        "Blames others for scheduling errors they owned",
+        "No method for prioritizing competing requests",
+        "Dismissive attitude toward routine tasks"
+      ]
+    },
+    {
+      "slug": "account-manager",
+      "title": "Account Manager",
+      "scope": "Manages and grows existing B2B customer accounts",
+      "questions": [
+        {
+          "id": "account-manager-01",
+          "competency": "Relationship building",
+          "type": "behavioral",
+          "question": "Tell me about a difficult client relationship you turned around."
+        },
+        {
+          "id": "account-manager-02",
+          "competency": "Relationship building",
+          "type": "situational",
+          "question": "A key contact at one of your accounts leaves the company. What do you do?"
+        },
+        {
+          "id": "account-manager-03",
+          "competency": "Retention and customer health",
+          "type": "behavioral",
+          "question": "Describe an account that was at risk of leaving. How did you spot it and what did you do?"
+        },
+        {
+          "id": "account-manager-04",
+          "competency": "Retention and customer health",
+          "type": "situational",
+          "question": "A customer tells you they are evaluating a competitor before renewal. What do you do?"
+        },
+        {
+          "id": "account-manager-05",
+          "competency": "Growth and commercial skills",
+          "type": "behavioral",
+          "question": "Tell me about an upsell or expansion you achieved. How did you identify the opportunity?"
+        },
+        {
+          "id": "account-manager-06",
+          "competency": "Growth and commercial skills",
+          "type": "situational",
+          "question": "A customer asks for a discount at renewal and hints they may leave. How do you handle it?"
+        },
+        {
+          "id": "account-manager-07",
+          "competency": "Coordination and advocacy",
+          "type": "behavioral",
+          "question": "Tell me about a time you had to push internally to get something done for a customer."
+        },
+        {
+          "id": "account-manager-08",
+          "competency": "Coordination and advocacy",
+          "type": "situational",
+          "question": "A customer reports a recurring product issue that engineering has not prioritized. What do you do?"
+        },
+        {
+          "id": "account-manager-09",
+          "competency": "Organization and forecasting",
+          "type": "behavioral",
+          "question": "How do you manage a portfolio of accounts with different needs and renewal dates?"
+        },
+        {
+          "id": "account-manager-10",
+          "competency": "Organization and forecasting",
+          "type": "situational",
+          "question": "You are asked to forecast renewals for next quarter. How do you build the forecast?"
+        },
+        {
+          "id": "account-manager-11",
+          "competency": "Relationship building",
+          "type": "situational",
+          "question": "Walk me through how you would run a quarterly business review with a strategic account."
+        },
+        {
+          "id": "account-manager-12",
+          "competency": "Coordination and advocacy",
+          "type": "behavioral",
+          "question": "Tell me about a customer request you had to say no to. How did you handle it?"
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "Relationship building",
+          "anchors": {
+            "5": "Builds relationships with several stakeholders, understands their goals, and earns trust through follow-through.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Relies on a single contact, or cannot describe how trust was built."
+          }
+        },
+        {
+          "competency": "Retention and customer health",
+          "anchors": {
+            "5": "Watches usage and engagement signals, addresses the root cause, and involves the right internal teams early.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Notices risk only when the customer cancels, or responds with discounts alone."
+          }
+        },
+        {
+          "competency": "Growth and commercial skills",
+          "anchors": {
+            "5": "Links growth to the customer's goals, prepares a clear business case, and negotiates without damaging the relationship.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Pushes products the customer does not need, or gives concessions without understanding the concern."
+          }
+        },
+        {
+          "competency": "Coordination and advocacy",
+          "anchors": {
+            "5": "Advocates for the customer with evidence, sets realistic expectations, and coordinates internal teams.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Promises things the company cannot deliver, or blames other teams to the customer."
+          }
+        },
+        {
+          "competency": "Organization and forecasting",
+          "anchors": {
+            "5": "Keeps accurate records, plans renewals ahead of time, and forecasts based on evidence.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Relies on memory, or forecasts based on hope rather than account signals."
+          }
+        }
+      ],
+      "green_flags": [
+        "Talks about customer outcomes and goals, not just revenue",
+        "Describes specific signals used to judge account health",
+        "Mentions working with customer success, support or product teams",
+        "Gives concrete numbers or results where appropriate"
+      ],
+      "red_flags": [
+        "Blames customers for churn",
+        "Cannot describe how they prepare for a renewal",
+        "Overpromises to win deals",
+        "No example of handling a difficult conversation"
+      ]
+    },
+    {
+      "slug": "pharmacist",
+      "title": "Pharmacist",
+      "scope": "Community or hospital pharmacy. Verify licensure and credentials separately.",
+      "questions": [
+        {
+          "id": "pharmacist-01",
+          "competency": "Patient safety and accuracy",
+          "type": "behavioral",
+          "question": "Tell me about a prescription error you caught before it reached a patient. What alerted you?"
+        },
+        {
+          "id": "pharmacist-02",
+          "competency": "Patient safety and accuracy",
+          "type": "situational",
+          "question": "A prescription has a dose that looks unusually high for the patient. What do you do?"
+        },
+        {
+          "id": "pharmacist-03",
+          "competency": "Clinical knowledge and judgment",
+          "type": "behavioral",
+          "question": "Describe a time you recommended a change to a patient's medication therapy."
+        },
+        {
+          "id": "pharmacist-04",
+          "competency": "Clinical knowledge and judgment",
+          "type": "situational",
+          "question": "A patient asks whether they can take an over-the-counter cold medicine with their current prescriptions. How do you handle it?"
+        },
+        {
+          "id": "pharmacist-05",
+          "competency": "Patient communication and counseling",
+          "type": "behavioral",
+          "question": "Tell me about a time you helped a patient who did not understand how to take their medication."
+        },
+        {
+          "id": "pharmacist-06",
+          "competency": "Patient communication and counseling",
+          "type": "situational",
+          "question": "A patient is upset that their prescription is not ready and their insurance needs prior authorization. How do you respond?"
+        },
+        {
+          "id": "pharmacist-07",
+          "competency": "Workflow and teamwork",
+          "type": "behavioral",
+          "question": "Describe a busy shift and how you kept the work accurate."
+        },
+        {
+          "id": "pharmacist-08",
+          "competency": "Workflow and teamwork",
+          "type": "situational",
+          "question": "A technician notices a possible error but is hesitant to raise it. How do you encourage the team to speak up?"
+        },
+        {
+          "id": "pharmacist-09",
+          "competency": "Ethics and compliance",
+          "type": "behavioral",
+          "question": "Tell me about a situation where you had to follow a regulation that was inconvenient."
+        },
+        {
+          "id": "pharmacist-10",
+          "competency": "Ethics and compliance",
+          "type": "situational",
+          "question": "You suspect a prescription may be fraudulent. What do you do?"
+        },
+        {
+          "id": "pharmacist-11",
+          "competency": "Clinical knowledge and judgment",
+          "type": "behavioral",
+          "question": "How do you keep your clinical knowledge current?"
+        },
+        {
+          "id": "pharmacist-12",
+          "competency": "Patient safety and accuracy",
+          "type": "situational",
+          "question": "A patient reports a side effect from a new medication. What do you do?"
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "Patient safety and accuracy",
+          "anchors": {
+            "5": "Checks prescriptions systematically, verifies concerns with the prescriber, and puts patient safety first.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Dispenses without checking, or assumes someone else verified it."
+          }
+        },
+        {
+          "competency": "Clinical knowledge and judgment",
+          "anchors": {
+            "5": "Applies clinical knowledge, checks interactions and patient factors, and explains the reasoning.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Gives advice without checking, or cannot explain the reasoning."
+          }
+        },
+        {
+          "competency": "Patient communication and counseling",
+          "anchors": {
+            "5": "Explains clearly in plain language, checks understanding, and stays calm and respectful.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Uses jargon, rushes counseling, or becomes defensive."
+          }
+        },
+        {
+          "competency": "Workflow and teamwork",
+          "anchors": {
+            "5": "Organizes workflow, delegates appropriately, and creates a team culture where safety concerns are raised.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Cannot prioritize under pressure, or discourages questions."
+          }
+        },
+        {
+          "competency": "Ethics and compliance",
+          "anchors": {
+            "5": "Follows laws and professional standards, documents decisions, and raises concerns through proper channels.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Bends rules for convenience, or ignores warning signs."
+          }
+        }
+      ],
+      "green_flags": [
+        "Describes specific safety checks and verification steps",
+        "Explains clinical reasoning clearly",
+        "Shows empathy for patients in stressful situations",
+        "Mentions documentation and reporting where relevant"
+      ],
+      "red_flags": [
+        "Dismisses the importance of double-checking",
+        "Cannot describe how they would handle a suspected error",
+        "Speaks about patients disrespectfully",
+        "Treats regulations as obstacles rather than safeguards"
+      ]
+    },
+    {
+      "slug": "machine-learning-engineer",
+      "title": "Machine Learning Engineer",
+      "scope": "Builds, deploys and maintains ML models in production",
+      "questions": [
+        {
+          "id": "machine-learning-engineer-01",
+          "competency": "ML problem framing and modeling",
+          "type": "behavioral",
+          "question": "Tell me about a machine learning problem you worked on from start to finish. How did you define success?"
+        },
+        {
+          "id": "machine-learning-engineer-02",
+          "competency": "ML problem framing and modeling",
+          "type": "situational",
+          "question": "A team wants to predict customer churn. How would you approach the problem before training any model?"
+        },
+        {
+          "id": "machine-learning-engineer-03",
+          "competency": "Data quality and evaluation",
+          "type": "behavioral",
+          "question": "Describe a time data problems affected a model. How did you find and fix them?"
+        },
+        {
+          "id": "machine-learning-engineer-04",
+          "competency": "Data quality and evaluation",
+          "type": "situational",
+          "question": "Your model's offline accuracy is high, but users say its predictions are poor. What do you investigate?"
+        },
+        {
+          "id": "machine-learning-engineer-05",
+          "competency": "Deployment and production",
+          "type": "behavioral",
+          "question": "Tell me about a model you deployed. How did you monitor it afterwards?"
+        },
+        {
+          "id": "machine-learning-engineer-06",
+          "competency": "Deployment and production",
+          "type": "situational",
+          "question": "A model's performance slowly degrades over three months in production. What do you do?"
+        },
+        {
+          "id": "machine-learning-engineer-07",
+          "competency": "Software engineering practices",
+          "type": "behavioral",
+          "question": "Describe how you keep machine learning code reproducible and maintainable."
+        },
+        {
+          "id": "machine-learning-engineer-08",
+          "competency": "Software engineering practices",
+          "type": "situational",
+          "question": "A teammate's experiment cannot be reproduced because the data and parameters were not recorded. What do you suggest?"
+        },
+        {
+          "id": "machine-learning-engineer-09",
+          "competency": "Communication and collaboration",
+          "type": "behavioral",
+          "question": "Tell me about explaining a model's results or limitations to a non-technical stakeholder."
+        },
+        {
+          "id": "machine-learning-engineer-10",
+          "competency": "Communication and collaboration",
+          "type": "situational",
+          "question": "A product manager asks for a model that is \"100% accurate\". How do you respond?"
+        },
+        {
+          "id": "machine-learning-engineer-11",
+          "competency": "Deployment and production",
+          "type": "situational",
+          "question": "Walk me through how you would detect and handle data drift."
+        },
+        {
+          "id": "machine-learning-engineer-12",
+          "competency": "Data quality and evaluation",
+          "type": "behavioral",
+          "question": "Tell me about a model you decided not to deploy. Why?"
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "ML problem framing and modeling",
+          "anchors": {
+            "5": "Clarifies the business goal, defines metrics that match it, sets a baseline, and chooses models for good reasons.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Starts with a complex model without defining the goal or a baseline."
+          }
+        },
+        {
+          "competency": "Data quality and evaluation",
+          "anchors": {
+            "5": "Checks data quality, leakage and splits, evaluates on relevant slices, and compares against real-world behavior.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Trusts a single accuracy number, or ignores data issues."
+          }
+        },
+        {
+          "competency": "Deployment and production",
+          "anchors": {
+            "5": "Plans for serving, monitoring, drift detection, rollback and retraining, and understands latency and cost constraints.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Treats deployment as handing off a notebook, or has no plan for monitoring."
+          }
+        },
+        {
+          "competency": "Software engineering practices",
+          "anchors": {
+            "5": "Uses version control, testing, experiment tracking and code review, and writes code others can run.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Cannot reproduce their own results, or treats engineering practices as unnecessary."
+          }
+        },
+        {
+          "competency": "Communication and collaboration",
+          "anchors": {
+            "5": "Explains tradeoffs and limitations clearly, sets realistic expectations, and works well with product and data partners.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Overpromises, or cannot explain results outside technical terms."
+          }
+        }
+      ],
+      "green_flags": [
+        "Mentions baselines and appropriate evaluation metrics",
+        "Talks about data leakage or train-test split issues without prompting",
+        "Considers monitoring, drift and retraining",
+        "Explains tradeoffs between model complexity, latency and cost"
+      ],
+      "red_flags": [
+        "Cannot explain how they evaluated a model",
+        "Claims results without describing the data or baseline",
+        "Ignores production constraints entirely",
+        "Overstates what a model can do"
+      ]
+    },
+    {
+      "slug": "technical-support-engineer",
+      "title": "Technical Support Engineer",
+      "scope": "Supports developers or technical users of a software product",
+      "questions": [
+        {
+          "id": "technical-support-engineer-01",
+          "competency": "Troubleshooting",
+          "type": "behavioral",
+          "question": "Tell me about a difficult technical issue you diagnosed for a customer. How did you narrow it down?"
+        },
+        {
+          "id": "technical-support-engineer-02",
+          "competency": "Troubleshooting",
+          "type": "situational",
+          "question": "A customer reports intermittent API errors that you cannot reproduce. What do you do?"
+        },
+        {
+          "id": "technical-support-engineer-03",
+          "competency": "Technical knowledge",
+          "type": "behavioral",
+          "question": "Describe a time you had to learn a new part of the product or stack to solve a ticket."
+        },
+        {
+          "id": "technical-support-engineer-04",
+          "competency": "Technical knowledge",
+          "type": "situational",
+          "question": "A customer asks a question about a feature you have never used. How do you handle it?"
+        },
+        {
+          "id": "technical-support-engineer-05",
+          "competency": "Customer communication",
+          "type": "behavioral",
+          "question": "Tell me about explaining a complex technical issue to a non-technical customer."
+        },
+        {
+          "id": "technical-support-engineer-06",
+          "competency": "Customer communication",
+          "type": "situational",
+          "question": "A customer is frustrated because their issue has been open for a week. How do you respond?"
+        },
+        {
+          "id": "technical-support-engineer-07",
+          "competency": "Escalation and collaboration",
+          "type": "behavioral",
+          "question": "Tell me about a bug you escalated to engineering. How did you present it?"
+        },
+        {
+          "id": "technical-support-engineer-08",
+          "competency": "Escalation and collaboration",
+          "type": "situational",
+          "question": "Engineering says a reported bug is low priority, but the customer is blocked. What do you do?"
+        },
+        {
+          "id": "technical-support-engineer-09",
+          "competency": "Documentation and improvement",
+          "type": "behavioral",
+          "question": "Tell me about documentation or tooling you created that reduced repeat tickets."
+        },
+        {
+          "id": "technical-support-engineer-10",
+          "competency": "Documentation and improvement",
+          "type": "situational",
+          "question": "You notice the same integration question coming in every week. What do you do?"
+        },
+        {
+          "id": "technical-support-engineer-11",
+          "competency": "Troubleshooting",
+          "type": "situational",
+          "question": "Walk me through how you would debug a webhook that a customer says is not arriving."
+        },
+        {
+          "id": "technical-support-engineer-12",
+          "competency": "Troubleshooting",
+          "type": "behavioral",
+          "question": "Tell me about a time you were wrong about the cause of an issue. What did you learn?"
+        }
+      ],
+      "rubric": [
+        {
+          "competency": "Troubleshooting",
+          "anchors": {
+            "5": "Gathers logs, versions and steps to reproduce, forms hypotheses, and isolates the cause methodically.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Guesses, asks the customer to try random fixes, or escalates without investigation."
+          }
+        },
+        {
+          "competency": "Technical knowledge",
+          "anchors": {
+            "5": "Understands the product and underlying technology, reads code or docs when needed, and is honest about what they do not know.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Pretends to know, or cannot explain basic concepts they claim to use."
+          }
+        },
+        {
+          "competency": "Customer communication",
+          "anchors": {
+            "5": "Explains clearly for the audience, sets expectations, and keeps the customer updated.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Uses jargon without checking understanding, or leaves customers without updates."
+          }
+        },
+        {
+          "competency": "Escalation and collaboration",
+          "anchors": {
+            "5": "Writes clear, reproducible bug reports, advocates with evidence, and keeps the customer informed.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Escalates without details, or blames engineering to the customer."
+          }
+        },
+        {
+          "competency": "Documentation and improvement",
+          "anchors": {
+            "5": "Documents solutions, improves knowledge bases, and feeds patterns back to product and engineering.",
+            "4": "Good: a relevant example with the candidate's own actions and a result; only minor gaps.",
+            "3": "Adequate: a relevant example, but thin on detail, own actions or results; needed prompting.",
+            "2": "Weak: the example is vague, off-topic or mostly about other people; little evidence of the skill.",
+            "1": "Solves each ticket in isolation and never documents."
+          }
+        }
+      ],
+      "green_flags": [
+        "Asks for logs, versions and reproduction steps early",
+        "Writes clear, structured explanations",
+        "Mentions documenting solutions for reuse",
+        "Shows patience with frustrated customers"
+      ],
+      "red_flags": [
+        "Blames the customer for technical issues",
+        "Cannot describe a debugging method",
+        "Escalates without gathering basic details",
+        "Avoids saying \"I don't know\" when appropriate"
+      ]
     }
   ]
 }
