@@ -323,3 +323,99 @@ operations-manager-09,operations-manager,Operations Manager,Budget and metrics,b
 operations-manager-10,operations-manager,Operations Manager,Budget and metrics,situational,You must cut costs 10 percent. Where do you start?
 operations-manager-11,operations-manager,Operations Manager,Process improvement,behavioral,Tell me about a decision that went badly. What did you change?
 operations-manager-12,operations-manager,Operations Manager,People leadership,situational,How do you communicate change to a skeptical team?
+qa-engineer-01,qa-engineer,QA / Test Engineer,Test design and coverage,behavioral,Tell me about a feature where you found a serious bug that others had missed. How did you design the tests that caught it?
+qa-engineer-02,qa-engineer,QA / Test Engineer,Test design and coverage,situational,You are given a new password-reset flow and one day to test it. How do you decide what to test?
+qa-engineer-03,qa-engineer,QA / Test Engineer,Automation and tooling,behavioral,"Describe a test suite you automated or improved. What did you automate first, and why?"
+qa-engineer-04,qa-engineer,QA / Test Engineer,Automation and tooling,situational,Your regression suite takes three hours and fails randomly about once a week. What do you do?
+qa-engineer-05,qa-engineer,QA / Test Engineer,Bug reporting and communication,behavioral,Tell me about a bug report you wrote that a developer pushed back on. What happened?
+qa-engineer-06,qa-engineer,QA / Test Engineer,Bug reporting and communication,situational,"A developer says a bug you filed is ""working as designed"" two days before release. How do you handle it?"
+qa-engineer-07,qa-engineer,QA / Test Engineer,Quality mindset and risk,behavioral,"Describe a release you were worried about. What did you raise, and what was decided?"
+qa-engineer-08,qa-engineer,QA / Test Engineer,Quality mindset and risk,situational,You find a medium-severity bug on release day. The team wants to ship. What do you do?
+qa-engineer-09,qa-engineer,QA / Test Engineer,Curiosity and learning,behavioral,Tell me about a testing technique or tool you learned on your own. How did you apply it?
+qa-engineer-10,qa-engineer,QA / Test Engineer,Curiosity and learning,situational,You join a team whose product and stack are new to you. How do you get to useful testing in the first weeks?
+qa-engineer-11,qa-engineer,QA / Test Engineer,Test design and coverage,situational,Walk me through how you would test an API endpoint that creates an order.
+qa-engineer-12,qa-engineer,QA / Test Engineer,Quality mindset and risk,behavioral,Tell me about a time a bug escaped to production. What did you change afterwards?
+security-engineer-01,security-engineer,Security Engineer,Threat modeling and risk,behavioral,"Tell me about a system you threat modeled. What threats did you find, and what changed?"
+security-engineer-02,security-engineer,Security Engineer,Threat modeling and risk,situational,A team plans to launch a file-upload feature next month. How would you assess its security risks?
+security-engineer-03,security-engineer,Security Engineer,Technical depth,behavioral,Describe a vulnerability you found or fixed. How did you confirm it and how was it fixed?
+security-engineer-04,security-engineer,Security Engineer,Technical depth,situational,You see user input being placed directly into a database query in a code review. What do you tell the developer?
+security-engineer-05,security-engineer,Security Engineer,Incident response,behavioral,Tell me about a security incident you helped handle. What was your role?
+security-engineer-06,security-engineer,Security Engineer,Incident response,situational,An alert suggests a production server may be compromised. What are your first steps?
+security-engineer-07,security-engineer,Security Engineer,Working with engineering teams,behavioral,Tell me about a time you had to convince a team to fix a security issue they did not prioritize.
+security-engineer-08,security-engineer,Security Engineer,Working with engineering teams,situational,A product team says your security requirement will delay their launch by two weeks. What do you do?
+security-engineer-09,security-engineer,Security Engineer,Keeping current and ethics,behavioral,How do you keep up with new vulnerabilities and attack techniques?
+security-engineer-10,security-engineer,Security Engineer,Keeping current and ethics,situational,You discover a vulnerability in a third-party product your company uses. What do you do?
+security-engineer-11,security-engineer,Security Engineer,Technical depth,situational,Walk me through how you would secure secrets such as API keys in a CI/CD pipeline.
+security-engineer-12,security-engineer,Security Engineer,Working with engineering teams,behavioral,Tell me about a security control you introduced that developers actually liked using. Why did it work?
+business-analyst-01,business-analyst,Business Analyst,Requirements gathering,behavioral,Tell me about a project where the stakeholders disagreed about what they needed. How did you get to clear requirements?
+business-analyst-02,business-analyst,Business Analyst,Requirements gathering,situational,"A stakeholder says ""we need a new dashboard"" but cannot say what decisions it should support. What do you do?"
+business-analyst-03,business-analyst,Business Analyst,Analysis and problem solving,behavioral,Describe a process you analyzed and improved. How did you find the problem?
+business-analyst-04,business-analyst,Business Analyst,Analysis and problem solving,situational,Order processing takes twice as long as it did last year. How would you investigate?
+business-analyst-05,business-analyst,Business Analyst,Data and documentation,behavioral,Tell me about a report or analysis you built that changed a decision.
+business-analyst-06,business-analyst,Business Analyst,Data and documentation,situational,You are asked for a recommendation and the available data is incomplete. What do you do?
+business-analyst-07,business-analyst,Business Analyst,Stakeholder communication,behavioral,Tell me about a time you had to explain a technical constraint to a non-technical audience.
+business-analyst-08,business-analyst,Business Analyst,Stakeholder communication,situational,Two departments want conflicting changes to the same system. How do you handle it?
+business-analyst-09,business-analyst,Business Analyst,Delivery and change,behavioral,Describe a requirements change late in a project. How did you handle it?
+business-analyst-10,business-analyst,Business Analyst,Delivery and change,situational,Users resist a new process you helped design. What do you do?
+business-analyst-11,business-analyst,Business Analyst,Requirements gathering,situational,Walk me through how you would write acceptance criteria for a user story.
+business-analyst-12,business-analyst,Business Analyst,Analysis and problem solving,behavioral,Tell me about a time your analysis turned out to be wrong. What did you learn?
+executive-assistant-01,executive-assistant,Executive Assistant,Organization and prioritization,behavioral,Tell me about a week when several executives needed urgent help at the same time. How did you prioritize?
+executive-assistant-02,executive-assistant,Executive Assistant,Organization and prioritization,situational,"Your executive has two meetings booked at the same time, and both are important. What do you do?"
+executive-assistant-03,executive-assistant,Executive Assistant,Communication and discretion,behavioral,Describe a time you handled sensitive or confidential information.
+executive-assistant-04,executive-assistant,Executive Assistant,Communication and discretion,situational,A colleague asks you about a confidential meeting on your executive's calendar. How do you respond?
+executive-assistant-05,executive-assistant,Executive Assistant,Anticipation and problem solving,behavioral,Tell me about a problem you spotted and solved before your executive noticed it.
+executive-assistant-06,executive-assistant,Executive Assistant,Anticipation and problem solving,situational,A flight is cancelled the night before an important client meeting in another city. What do you do?
+executive-assistant-07,executive-assistant,Executive Assistant,Tools and accuracy,behavioral,"How do you keep calendars, travel and expenses accurate when details change often?"
+executive-assistant-08,executive-assistant,Executive Assistant,Tools and accuracy,situational,You notice an error in an expense report that has already been submitted. What do you do?
+executive-assistant-09,executive-assistant,Executive Assistant,Stakeholder relationships,behavioral,Tell me about building a good working relationship with a difficult colleague or external contact.
+executive-assistant-10,executive-assistant,Executive Assistant,Stakeholder relationships,situational,An executive from another team asks you to move your executive's meeting without explanation. What do you do?
+executive-assistant-11,executive-assistant,Executive Assistant,Organization and prioritization,situational,Walk me through how you would plan a multi-city business trip with meetings in each city.
+executive-assistant-12,executive-assistant,Executive Assistant,Anticipation and problem solving,behavioral,Tell me about a time you improved a process for the team you supported.
+account-manager-01,account-manager,Account Manager,Relationship building,behavioral,Tell me about a difficult client relationship you turned around.
+account-manager-02,account-manager,Account Manager,Relationship building,situational,A key contact at one of your accounts leaves the company. What do you do?
+account-manager-03,account-manager,Account Manager,Retention and customer health,behavioral,Describe an account that was at risk of leaving. How did you spot it and what did you do?
+account-manager-04,account-manager,Account Manager,Retention and customer health,situational,A customer tells you they are evaluating a competitor before renewal. What do you do?
+account-manager-05,account-manager,Account Manager,Growth and commercial skills,behavioral,Tell me about an upsell or expansion you achieved. How did you identify the opportunity?
+account-manager-06,account-manager,Account Manager,Growth and commercial skills,situational,A customer asks for a discount at renewal and hints they may leave. How do you handle it?
+account-manager-07,account-manager,Account Manager,Coordination and advocacy,behavioral,Tell me about a time you had to push internally to get something done for a customer.
+account-manager-08,account-manager,Account Manager,Coordination and advocacy,situational,A customer reports a recurring product issue that engineering has not prioritized. What do you do?
+account-manager-09,account-manager,Account Manager,Organization and forecasting,behavioral,How do you manage a portfolio of accounts with different needs and renewal dates?
+account-manager-10,account-manager,Account Manager,Organization and forecasting,situational,You are asked to forecast renewals for next quarter. How do you build the forecast?
+account-manager-11,account-manager,Account Manager,Relationship building,situational,Walk me through how you would run a quarterly business review with a strategic account.
+account-manager-12,account-manager,Account Manager,Coordination and advocacy,behavioral,Tell me about a customer request you had to say no to. How did you handle it?
+pharmacist-01,pharmacist,Pharmacist,Patient safety and accuracy,behavioral,Tell me about a prescription error you caught before it reached a patient. What alerted you?
+pharmacist-02,pharmacist,Pharmacist,Patient safety and accuracy,situational,A prescription has a dose that looks unusually high for the patient. What do you do?
+pharmacist-03,pharmacist,Pharmacist,Clinical knowledge and judgment,behavioral,Describe a time you recommended a change to a patient's medication therapy.
+pharmacist-04,pharmacist,Pharmacist,Clinical knowledge and judgment,situational,A patient asks whether they can take an over-the-counter cold medicine with their current prescriptions. How do you handle it?
+pharmacist-05,pharmacist,Pharmacist,Patient communication and counseling,behavioral,Tell me about a time you helped a patient who did not understand how to take their medication.
+pharmacist-06,pharmacist,Pharmacist,Patient communication and counseling,situational,A patient is upset that their prescription is not ready and their insurance needs prior authorization. How do you respond?
+pharmacist-07,pharmacist,Pharmacist,Workflow and teamwork,behavioral,Describe a busy shift and how you kept the work accurate.
+pharmacist-08,pharmacist,Pharmacist,Workflow and teamwork,situational,A technician notices a possible error but is hesitant to raise it. How do you encourage the team to speak up?
+pharmacist-09,pharmacist,Pharmacist,Ethics and compliance,behavioral,Tell me about a situation where you had to follow a regulation that was inconvenient.
+pharmacist-10,pharmacist,Pharmacist,Ethics and compliance,situational,You suspect a prescription may be fraudulent. What do you do?
+pharmacist-11,pharmacist,Pharmacist,Clinical knowledge and judgment,behavioral,How do you keep your clinical knowledge current?
+pharmacist-12,pharmacist,Pharmacist,Patient safety and accuracy,situational,A patient reports a side effect from a new medication. What do you do?
+machine-learning-engineer-01,machine-learning-engineer,Machine Learning Engineer,ML problem framing and modeling,behavioral,Tell me about a machine learning problem you worked on from start to finish. How did you define success?
+machine-learning-engineer-02,machine-learning-engineer,Machine Learning Engineer,ML problem framing and modeling,situational,A team wants to predict customer churn. How would you approach the problem before training any model?
+machine-learning-engineer-03,machine-learning-engineer,Machine Learning Engineer,Data quality and evaluation,behavioral,Describe a time data problems affected a model. How did you find and fix them?
+machine-learning-engineer-04,machine-learning-engineer,Machine Learning Engineer,Data quality and evaluation,situational,"Your model's offline accuracy is high, but users say its predictions are poor. What do you investigate?"
+machine-learning-engineer-05,machine-learning-engineer,Machine Learning Engineer,Deployment and production,behavioral,Tell me about a model you deployed. How did you monitor it afterwards?
+machine-learning-engineer-06,machine-learning-engineer,Machine Learning Engineer,Deployment and production,situational,A model's performance slowly degrades over three months in production. What do you do?
+machine-learning-engineer-07,machine-learning-engineer,Machine Learning Engineer,Software engineering practices,behavioral,Describe how you keep machine learning code reproducible and maintainable.
+machine-learning-engineer-08,machine-learning-engineer,Machine Learning Engineer,Software engineering practices,situational,A teammate's experiment cannot be reproduced because the data and parameters were not recorded. What do you suggest?
+machine-learning-engineer-09,machine-learning-engineer,Machine Learning Engineer,Communication and collaboration,behavioral,Tell me about explaining a model's results or limitations to a non-technical stakeholder.
+machine-learning-engineer-10,machine-learning-engineer,Machine Learning Engineer,Communication and collaboration,situational,"A product manager asks for a model that is ""100% accurate"". How do you respond?"
+machine-learning-engineer-11,machine-learning-engineer,Machine Learning Engineer,Deployment and production,situational,Walk me through how you would detect and handle data drift.
+machine-learning-engineer-12,machine-learning-engineer,Machine Learning Engineer,Data quality and evaluation,behavioral,Tell me about a model you decided not to deploy. Why?
+technical-support-engineer-01,technical-support-engineer,Technical Support Engineer,Troubleshooting,behavioral,Tell me about a difficult technical issue you diagnosed for a customer. How did you narrow it down?
+technical-support-engineer-02,technical-support-engineer,Technical Support Engineer,Troubleshooting,situational,A customer reports intermittent API errors that you cannot reproduce. What do you do?
+technical-support-engineer-03,technical-support-engineer,Technical Support Engineer,Technical knowledge,behavioral,Describe a time you had to learn a new part of the product or stack to solve a ticket.
+technical-support-engineer-04,technical-support-engineer,Technical Support Engineer,Technical knowledge,situational,A customer asks a question about a feature you have never used. How do you handle it?
+technical-support-engineer-05,technical-support-engineer,Technical Support Engineer,Customer communication,behavioral,Tell me about explaining a complex technical issue to a non-technical customer.
+technical-support-engineer-06,technical-support-engineer,Technical Support Engineer,Customer communication,situational,A customer is frustrated because their issue has been open for a week. How do you respond?
+technical-support-engineer-07,technical-support-engineer,Technical Support Engineer,Escalation and collaboration,behavioral,Tell me about a bug you escalated to engineering. How did you present it?
+technical-support-engineer-08,technical-support-engineer,Technical Support Engineer,Escalation and collaboration,situational,"Engineering says a reported bug is low priority, but the customer is blocked. What do you do?"
+technical-support-engineer-09,technical-support-engineer,Technical Support Engineer,Documentation and improvement,behavioral,Tell me about documentation or tooling you created that reduced repeat tickets.
+technical-support-engineer-10,technical-support-engineer,Technical Support Engineer,Documentation and improvement,situational,You notice the same integration question coming in every week. What do you do?
+technical-support-engineer-11,technical-support-engineer,Technical Support Engineer,Troubleshooting,situational,Walk me through how you would debug a webhook that a customer says is not arriving.
+technical-support-engineer-12,technical-support-engineer,Technical Support Engineer,Troubleshooting,behavioral,Tell me about a time you were wrong about the cause of an issue. What did you learn?
